@@ -66,3 +66,13 @@ presentation. Putting effects on each scene lets other packs share the
 meter without inheriting HZoi effects. Use a different task ID if a pack
 needs to change what the shared task means.
 [SceneZOI task schema](https://github.com/acepleiades/SceneZOI/blob/main/docs/scene-tasks.md)
+
+## Use the completion in a gameplay add-on
+
+The task event says that a participant reached the goal. Read the current
+action and its actor and target to decide what the completion means.
+SceneZOI Pregnancy checks for a directed vaginal action and the wearer's
+committed Barrier Protection state at that completion. HZoi Gameplay uses
+the same shared task to track goals and award encounter outcomes.
+[Pregnancy event requirements](https://github.com/acepleiades/SceneZOI-Pregnancy#which-events-can-start-a-pregnancy) ·
+[HZoi Gameplay outcome handling](https://github.com/acepleiades/HZoi-Gameplay/blob/main/docs/autonomous-scene-start.md#read-what-actually-happened)

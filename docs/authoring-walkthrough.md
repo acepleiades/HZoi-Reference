@@ -99,6 +99,12 @@ chosen expression set supplies the clip. Reserve a fixed facial pose for
 places where the shape is part of the scene’s timing or contact.
 [HZoi voice examples](voices.md) · [Expression examples](expressions.md)
 
+For overhead dialogue, use SceneZOI's shared speech queue in a gameplay add-on.
+HZoi Gameplay uses it for witness reactions and SceneZOI Pregnancy uses it for
+protection conversations. The voice sets above describe prerecorded audio
+played by the scene.
+[SceneZOI session speech](https://github.com/acepleiades/SceneZOI/blob/main/docs/session-speech.md)
+
 ## Give task completion a visible or audible result
 
 Follow [SceneZOI’s shared Excitement task](https://github.com/acepleiades/SceneZOI/blob/main/packs/scenezoi/tasks/excitement.json) into the

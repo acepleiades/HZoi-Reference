@@ -1,8 +1,8 @@
 # HZoi Reference
 
-**Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/scenezoi-hzoi-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
+**Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-This is the authoring edition of **HZoi 1.4.1**. Use **SceneZOI 1.6.3 or
+This authoring snapshot follows **HZoi 1.4.1**. Use **SceneZOI 1.6.3 or
 newer** for its shared neutral coverage profile, sofa scenes and pose/contact tags.
 It contains all 18 standing, bed and sofa scene definitions, the supporting pack data,
 34 rest-pose animation placeholders, the 9 supporting ModKit assets, and
@@ -37,6 +37,22 @@ For authoring help and collaboration, join the
 For your own pack’s starting files and schema, use the
 [SceneZOI authoring guide](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md).
 HZoi supplies data and media. SceneZOI handles playback, effects, and cleanup.
+
+## See how gameplay add-ons use these scenes
+
+- **HZoi Gameplay** uses the authored roles, actions and Excitement goals
+  to start staged encounters from native invitations.
+  [Start request and stage selection](https://github.com/acepleiades/HZoi-Gameplay/blob/main/docs/autonomous-scene-start.md)
+- **SceneZOI Barrier Protection** registers a condom-equipped attachment
+  that keeps the original scene's attachment track when the skeleton matches.
+  [Replacement variant](https://github.com/acepleiades/SceneZOI-Barrier-Protection/blob/main/packs/barrier/latex.json)
+- **SceneZOI Pregnancy** checks the current action, task completion and
+  committed protection state for the affected pair before an attempt can
+  qualify. [Pregnancy event requirements](https://github.com/acepleiades/SceneZOI-Pregnancy#which-events-can-start-a-pregnancy)
+
+For play with these add-ons, install the actual HZoi player ZIP and follow
+each add-on's requirements. This checkout is for inspecting the authoring
+examples and their asset paths.
 
 ## Build or inspect the example
 

@@ -49,6 +49,14 @@ replacement per Zoi; selecting your copy replaces HZoi's fallback when both
 packs are installed. Do not add a second copy through the ordinary prop API.
 [Independent-pack setup and scene example](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#how-do-i-make-my-animation-pack-independent-of-hzois-fallback-penis)
 
+For a runtime example, see SceneZOI Barrier Protection. Its named replacement
+uses the HZoi skeleton and follows the active scene's attachment track. A
+skeleton mismatch keeps the scene's original attachment. The add-on references
+HZoi's installed skeleton and materials. For your own standalone pack, use
+the asset paths from your project, as above.
+[Barrier Protection variant](https://github.com/acepleiades/SceneZOI-Barrier-Protection/blob/main/packs/barrier/latex.json) ·
+[SceneZOI attachment variant guide](https://github.com/acepleiades/SceneZOI/blob/main/docs/appearance-variants.md)
+
 The shared [body profile](https://github.com/acepleiades/SceneZOI/blob/main/packs/scenezoi/profiles/male_crotch.json) shows schema 2 with
 section and coverage bit 17. The stock patch's material slot is
 `shader_body_shader18`. The [material profile](../packs/hzoi/profiles/skin_hair.json)
