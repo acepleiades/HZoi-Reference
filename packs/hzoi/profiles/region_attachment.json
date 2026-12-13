@@ -2,12 +2,7 @@
   "schema_version": 1,
   "id": "hzoi.region_attachment",
   "body": "male",
-  "growth_steps": [
-    "Youth",
-    "Adult",
-    "Old",
-    "Elderly"
-  ],
+  "body_age": "Adult",
   "section": 17,
   "attachment": {
     "mesh": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy.HZoi_MaleAnatomy",

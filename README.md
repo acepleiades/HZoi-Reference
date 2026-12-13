@@ -2,8 +2,10 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-This authoring snapshot follows **HZoi 1.4.1**. Use **SceneZOI 1.6.3 or
-newer** for its shared neutral coverage profile, sofa scenes and pose/contact tags.
+This authoring snapshot uses the **HZoi 1.4.1** asset set. Pair it with a
+SceneZOI build that supports native pair eligibility. Scene roles require
+an Adult body, and SceneZOI checks inZOI's IsLovable condition for paired
+Suggestive and Explicit scenes.
 It contains all 18 standing, bed and sofa scene definitions, the supporting pack data,
 34 rest-pose animation placeholders, the 9 supporting ModKit assets, and
 silent replacements for all 702 proprietary audio sources. The original

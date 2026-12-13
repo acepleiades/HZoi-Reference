@@ -125,7 +125,11 @@ Catalog.value.nodes[group.id]=group
 local multi=resolved_node(group.id);assert(multi.attachments['hzoi.region_attachment.first'] and multi.attachments['hzoi.region_attachment.second'])
 assert(multi.attachments['hzoi.region_attachment.first']~=multi.attachments['hzoi.region_attachment.second'])
 assert(multi.attachments['hzoi.region_attachment.first'].animation==nil,'Unknown nodes use a static attachment')
-local packet=Catalog.simulation(node,{role='male'});assert(S.simulation(J.decode(J.encode(packet))).id==node.id)
+local male={id='1',role='male'}
+local female={id='2',role='female'}
+local packet=Catalog.simulation(node,male,{male,female})
+local decoded=S.simulation(J.decode(J.encode(packet)))
+assert(decoded.id==node.id and decoded.roster.male=='1' and decoded.roster.female=='2')
 assert(packet.cleanup_layers[1]=='SceneZOI_Prototype_MaleAnatomy')
 Catalog.value.profiles={rules={}};assert(not next(resolved_node('scenezoi.standing_idle').attachments),'No content pack means no optional attachments')
 local example={a='Japanese æ—¥æœ¬èªž \n \t " \\',b=J.array(),c={d=true},n=1.25,z=J.null}
