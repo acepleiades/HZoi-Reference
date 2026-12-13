@@ -1,0 +1,78 @@
+{
+  "id": "hzoi.bed_single_reverse_mounted_female",
+  "label": "Reverse Mounted Female",
+  "kind": "loop",
+  "duration": 5.0,
+  "fps": 60,
+  "tracks": {
+    "male": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_M.ReverseMountedFemale_S0_M",
+    "female": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_F.ReverseMountedFemale_S0_F"
+  },
+  "participants": {
+    "male": {
+      "body": "male",
+      "body_age": "Adult",
+      "is_lovable": true
+    },
+    "female": {
+      "body": "female",
+      "body_age": "Adult",
+      "is_lovable": true
+    }
+  },
+  "anchor_participant": "male",
+  "furniture": {
+    "kind": "bed.single",
+    "surface_height_cm": 0
+  },
+  "expressions": {
+    "male": {
+      "context": "Idle"
+    },
+    "female": {
+      "context": "Idle"
+    }
+  },
+  "gaze": {
+    "male": {
+      "participant": "female",
+      "component": "body",
+      "bones": [
+        "pelvis"
+      ]
+    }
+  },
+  "tags": [
+    "idle"
+  ],
+  "participant_tags": {
+    "male": [
+      "lying_on_back",
+      "on_bottom",
+      "looking_at_partner_pelvis"
+    ],
+    "female": [
+      "on_top",
+      "straddling_partner",
+      "facing_away"
+    ]
+  },
+  "navigation": [
+    {
+      "id": "mounted_female",
+      "target": "hzoi.bed_single_mounted_female",
+      "label": "Return...",
+      "priority": -1000
+    }
+  ],
+  "actions": [
+    {
+      "type": "idle",
+      "actor": "male"
+    },
+    {
+      "type": "idle",
+      "actor": "female"
+    }
+  ]
+}

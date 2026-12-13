@@ -1,0 +1,95 @@
+{
+  "id": "hzoi.solo_standing_masturbation_climax",
+  "label": "Standing Masturbation Climax",
+  "kind": "transition",
+  "duration": 5,
+  "fps": 60,
+  "tracks": {
+    "female": "/HZoi_660649D8/Animations/45_StandingMasturbation_Climax_F.45_StandingMasturbation_Climax_F"
+  },
+  "participants": {
+    "female": {
+      "body": "female",
+      "body_age": "Adult"
+    }
+  },
+  "anchor_participant": "female",
+  "navigation": [],
+  "tags": [
+    "standing"
+  ],
+  "participant_tags": {
+    "female": [
+      "standing"
+    ]
+  },
+  "actions": [
+    {
+      "type": "vulval_masturbation",
+      "actor": "female",
+      "target": "female",
+      "performer": "female"
+    }
+  ],
+  "outfits": {
+    "female": {
+      "remove_slots": [
+        "Bottom",
+        "Full"
+      ]
+    }
+  },
+  "expressions": {
+    "female": {
+      "context": "Pleasure"
+    }
+  },
+  "sfx": {
+    "contact": {
+      "mode": "bone_distance",
+      "owner": "female",
+      "sound_set": "hzoi.kutyu",
+      "source": [
+        {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "hand_r"
+          ]
+        },
+        {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "pelvis"
+          ]
+        }
+      ],
+      "distance": {
+        "from": {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "ring_03_r"
+          ]
+        },
+        "to": {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "pelvis",
+            "thigh_l",
+            "thigh_r"
+          ]
+        },
+        "max_distance_cm": 30,
+        "min_delta_cm": 0.09,
+        "cooldown": 0.2,
+        "sample_interval": 0.016666666666666666
+      },
+      "volume": 0.8,
+      "max_voices": 4
+    }
+  },
+  "destination": "hzoi.solo_standing_masturbation"
+}

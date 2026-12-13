@@ -9,14 +9,21 @@
       "target": "hzoi.standing_idle"
     },
     {
+      "hub": "scenezoi.solo_idle_female",
+      "id": "hzoi.enter_solo_standing",
+      "target": "hzoi.solo_standing_idle"
+    },
+    {
       "hub": "scenezoi.bed_queen_idle",
       "id": "hzoi.enter_bed_queen",
-      "target": "hzoi.bed_queen_idle"
+      "target": "hzoi.bed_queen_idle",
+      "priority": -100
     },
     {
       "hub": "scenezoi.bed_single_idle",
       "id": "hzoi.enter_bed_single",
-      "target": "hzoi.bed_single_idle"
+      "target": "hzoi.bed_single_idle",
+      "priority": -100
     },
     {
       "hub": "scenezoi.sofa_idle",

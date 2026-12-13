@@ -1,0 +1,54 @@
+{
+  "id": "hzoi.solo_standing_idle",
+  "label": "HZoi Standing Idle",
+  "kind": "loop",
+  "duration": 1.866667,
+  "fps": 30,
+  "tracks": {
+    "female": "/Game/Characters/Anims/Locomotion/Female/ANIM_F_IdleBase.ANIM_F_IdleBase"
+  },
+  "navigation": [
+    {
+      "id": "neutral",
+      "label": "Return...",
+      "target": "scenezoi.solo_idle_female",
+      "priority": -1000
+    },
+    {
+      "id": "standing_masturbation",
+      "target": "hzoi.solo_standing_masturbation",
+      "priority": 3001
+    },
+    {
+      "id": "standing_masturbation_variation",
+      "target": "hzoi.solo_standing_masturbation_variation",
+      "priority": 3002
+    }
+  ],
+  "participants": {
+    "female": {
+      "body": "female",
+      "body_age": "Adult"
+    }
+  },
+  "anchor_participant": "female",
+  "expressions": {
+    "female": {
+      "context": "Idle"
+    }
+  },
+  "tags": [
+    "standing"
+  ],
+  "participant_tags": {
+    "female": [
+      "standing"
+    ]
+  },
+  "actions": [
+    {
+      "type": "idle",
+      "actor": "female"
+    }
+  ]
+}

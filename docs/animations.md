@@ -1,14 +1,13 @@
 # HZoi animation inventory
 
-The reference includes 34 rest-pose AnimSequence placeholders at HZoi's
-animation paths. They use the same skeletons, frame rates and durations as
-the player pack, but contain no bone animation tracks, curves or notifies.
-Unreal holds the skeleton's reference pose throughout each placeholder.
-The original motion and FBX sources are not included.
+The reference includes 64 rest-pose AnimSequences at the HZoi 1.6.0 animation
+paths. They match the player pack's skeletons, frame rates and durations.
+Unreal holds the skeleton's reference pose throughout each clip. The native
+validation report verifies zero bone tracks, curves and notifies for each clip.
 
 In the scene declarations, F and M tracks target the characters. MA tracks
 target the attached mesh independently on the same scene clock. The table
-shows the paths and timing retained for those examples, not playable HZoi motion.
+shows the paths and timing retained for those examples.
 
 | Source stem | Tracks | Duration |
 | --- | --- | --- |
@@ -25,6 +24,30 @@ shows the paths and timing retained for those examples, not playable HZoi motion
 | `HZoi_sofa_fellatio` | F, M, MA | 10 s |
 | `HZoi_sofa_rear_sex` | F, M, MA | 10 s |
 
+## Converted bed tracks
+
+The single-bed and queen-bed branches share 27 converted tracks across
+these nine sets. Each frame count measures intervals at 60 fps.
+
+| Source stems | Tracks per stem | Duration at 60 fps |
+| --- | --- | --- |
+| `FemaleAllFours_S0`, `FemaleLyingOnSide_S0`, `Sitting_S0`, `SpreadLegsFemale_S0` | F, M, MA | 280 frames (4⅔ s) |
+| `MountedFemale_S0`, `ReverseMountedFemale_S0` | F, M, MA | 300 frames (5 s) |
+| `KissingRubbingClitoris_S2`, `LyingRubbingClitoris_S2`, `SpooningSex_S2` | F, M, MA | 600 frames (10 s) |
+
+## Standing solo tracks
+
+| Object stem | Use | Duration at 60 fps |
+| --- | --- | --- |
+| `45_StandingMasturbation_S1_F` | First solo loop | 600 frames (10 s) |
+| `45_StandingMasturbation2_S1_F` | Second solo loop | 600 frames (10 s) |
+| `45_StandingMasturbation_Climax_F` | Shared one-shot | 300 frames (5 s) |
+
+The female solo hub references inZOI's own idle animation. Each loop routes
+to a one-shot on task completion, and each one-shot returns to its own loop.
+
+## Timing and asset paths
+
 The [import plan](../imports.json) maps source filenames to the native
 object paths used by the scene JSON. The
 [animation inventory](../animation-inventory.json) gives the original
@@ -36,7 +59,6 @@ the verified empty animation data and hashes of the generated packages.
 These inventories can guide exports from your own animation rig.
 
 The HZoi bed idle nodes reuse the framework's neutral bed body tracks.
-The single-bed and queen-bed branches share compatible HZoi animation assets.
 The AAL scenes reference a separate library supplied by the player.
 The sofa branch uses `sofa.pair` and a 44 cm authored support plane. Its
 activity tracks contain one-second cycles at 60 fps, with the movement peak

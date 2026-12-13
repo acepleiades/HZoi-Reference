@@ -1,0 +1,184 @@
+{
+  "id": "hzoi.solo_standing_masturbation",
+  "label": "Standing Masturbation",
+  "kind": "loop",
+  "duration": 10,
+  "fps": 60,
+  "tracks": {
+    "female": "/HZoi_660649D8/Animations/45_StandingMasturbation_S1_F.45_StandingMasturbation_S1_F"
+  },
+  "participants": {
+    "female": {
+      "body": "female",
+      "body_age": "Adult"
+    }
+  },
+  "anchor_participant": "female",
+  "navigation": [
+    {
+      "id": "idle",
+      "label": "Return...",
+      "target": "hzoi.solo_standing_idle",
+      "priority": -1000
+    }
+  ],
+  "tags": [
+    "standing"
+  ],
+  "participant_tags": {
+    "female": [
+      "standing"
+    ]
+  },
+  "actions": [
+    {
+      "type": "vulval_masturbation",
+      "actor": "female",
+      "target": "female",
+      "performer": "female"
+    }
+  ],
+  "outfits": {
+    "female": {
+      "remove_slots": [
+        "Bottom",
+        "Full"
+      ]
+    }
+  },
+  "expressions": {
+    "female": {
+      "context": "Pleasure"
+    }
+  },
+  "sfx": {
+    "contact": {
+      "mode": "bone_distance",
+      "owner": "female",
+      "sound_set": "hzoi.kutyu",
+      "source": [
+        {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "hand_r"
+          ]
+        },
+        {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "pelvis"
+          ]
+        }
+      ],
+      "distance": {
+        "from": {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "ring_03_r"
+          ]
+        },
+        "to": {
+          "participant": "female",
+          "component": "body",
+          "bones": [
+            "pelvis",
+            "thigh_l",
+            "thigh_r"
+          ]
+        },
+        "max_distance_cm": 30,
+        "min_delta_cm": 0.09,
+        "cooldown": 0.2,
+        "sample_interval": 0.016666666666666666
+      },
+      "volume": 0.8,
+      "max_voices": 4
+    }
+  },
+  "movement_timing": {
+    "cycles_per_second": 2,
+    "peak_phase": 0.5
+  },
+  "voices": {
+    "female": {
+      "context": "sex"
+    }
+  },
+  "tasks": {
+    "female": {
+      "excitement": {
+        "rate": 1,
+        "cap_percent": 100
+      }
+    }
+  },
+  "task_completion_routes": {
+    "female": {
+      "excitement": "hzoi.solo_standing_masturbation_climax"
+    }
+  },
+  "task_completion_voices": {
+    "female": {
+      "excitement": [
+        {
+          "participant": "female",
+          "context": "sex",
+          "response": "orgasm",
+          "fade_out": 0.25,
+          "priority": 10
+        }
+      ]
+    }
+  },
+  "completion_responses": {
+    "female": {
+      "excitement": {
+        "enabled": true,
+        "shake": {
+          "delay": 0.5,
+          "duration": 3,
+          "bursts": 1,
+          "duty_cycle": 1,
+          "frequency_hz": 18,
+          "amplitude_degrees": 1.25,
+          "bones": [
+            {
+              "bone": "thigh_l",
+              "child": "calf_l",
+              "weight": 1
+            },
+            {
+              "bone": "calf_l",
+              "child": "foot_l",
+              "weight": 0.4
+            },
+            {
+              "bone": "foot_l",
+              "child": "ball_l",
+              "weight": 0.05
+            },
+            {
+              "bone": "thigh_r",
+              "child": "calf_r",
+              "weight": -0.8
+            },
+            {
+              "bone": "calf_r",
+              "child": "foot_r",
+              "weight": -0.32
+            },
+            {
+              "bone": "foot_r",
+              "child": "ball_r",
+              "weight": -0.04
+            }
+          ],
+          "during_transition": true
+        }
+      }
+    }
+  }
+}

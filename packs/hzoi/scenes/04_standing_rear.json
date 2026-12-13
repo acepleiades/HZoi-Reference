@@ -44,7 +44,8 @@
     {
       "id": "idle",
       "label": "Return...",
-      "target": "hzoi.standing_idle"
+      "target": "hzoi.standing_idle",
+      "priority": -1000
     }
   ],
   "participants": {

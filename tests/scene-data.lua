@@ -14,14 +14,46 @@ for _,size in ipairs({'queen','single'})do
  local prefix='hzoi.bed_'..size..'_'
  local stock=graph.nodes['scenezoi.bed_'..size..'_idle']
  local hub=assert(graph.nodes[prefix..'idle'])
- assert(#stock.navigation==1 and stock.navigation[1].target==hub.id and #hub.navigation==5)
+ assert(not graph.nodes[prefix..'spooning_idle'])
+ assert(#stock.navigation==1 and stock.navigation[1].target==hub.id and stock.navigation[1].priority==-100 and #hub.navigation==7)
  assert(not hub.starting_hub and V.equal(stock.tracks,hub.tracks))
- assert(hub.navigation[1].target==stock.id)
- for _,name in ipairs({'handjob','fellatio','female_mounted_sex_kissing'})do
+ assert(hub.navigation[1].target==stock.id and hub.navigation[1].priority==-1000)
+ for i,name in ipairs({'sitting','handjob','fellatio','kissing_rubbing_clitoris','lying_rubbing_clitoris','spooning_sex'})do
+  local entry=hub.navigation[i+1]
+  assert(entry.target==prefix..name and entry.priority>hub.navigation[i].priority)
+ end
+ for _,name in ipairs({'handjob','fellatio'})do
   local node=assert(graph.nodes[prefix..name])
   assert(node.furniture.kind=='bed.'..size and #node.navigation==1 and node.navigation[1].target==hub.id)
  end
+ for _,name in ipairs({'spooning_sex','lying_rubbing_clitoris','kissing_rubbing_clitoris'})do
+  local node=assert(graph.nodes[prefix..name])
+  assert(node.furniture.kind=='bed.'..size and #node.navigation==1 and node.navigation[1].target==hub.id)
+  assert(node.navigation[1].priority==-1000 and node.navigation[1].label=='Return...')
+ end
+ local sitting=assert(graph.nodes[prefix..'sitting'])
+ assert(sitting.furniture.kind=='bed.'..size and sitting.navigation[1].target==hub.id)
+ for _,name in ipairs({'lying_rubbing_clitoris','kissing_rubbing_clitoris'})do
+  local node=graph.nodes[prefix..name]
+  assert(V.equal(node.outfits.female.remove_slots,{'Bottom','Full'}) and not node.outfits.male)
+  local contact=node.sfx.contact
+  assert(contact.mode=='bone_distance' and contact.sound_set=='hzoi.kutyu')
+  local distance=contact.distance
+  assert(distance.from.participant=='male')
+  if name=='lying_rubbing_clitoris'then
+   assert(distance.from.bones[1]=='pinky_03_l' and distance.min_delta_cm==.056 and distance.cooldown==.4 and distance.sample_interval==1/60)
+   assert(V.equal(distance.to.bones,{'pelvis','thigh_l','thigh_r'}))
+  else
+   assert(distance.from.bones[1]=='ring_03_l' and distance.min_delta_cm==.12 and distance.sample_interval==1/60)
+   assert(V.equal(distance.to.bones,{'pelvis'}))
+  end
+  assert(contact.distance.to.participant=='female' and contact.distance.to.bones[1]=='pelvis')
+ end
  local mounted=graph.nodes[prefix..'female_mounted_sex_kissing']
+ local mounted_idle=assert(graph.nodes[prefix..'mounted_female'])
+ assert(#mounted_idle.navigation==3 and mounted_idle.navigation[2].target==prefix..'reverse_mounted_female'
+  and mounted_idle.navigation[3].target==mounted.id)
+ assert(#mounted.navigation==1 and mounted.navigation[1].target==mounted_idle.id and mounted.navigation[1].priority==-1000)
  assert(mounted.voices.female.context=='kiss' and mounted.expressions.female.context=='kiss' and mounted.expressions.male.context=='kiss')
  local penetration
  for _,a in ipairs(mounted.actions)do if a.type=='vaginal_sex' then penetration=a end end
@@ -31,8 +63,11 @@ end
 for _,size in ipairs({'queen','single'})do
  local prefix='hzoi.bed_'..size..'_'
  local external=assert(graph.nodes[prefix..'aal_frontal'])
+ local spread=assert(graph.nodes[prefix..'spread_legs_female'])
+ assert(#spread.navigation==4 and spread.navigation[4].target==external.id
+  and spread.navigation[4].priority>spread.navigation[3].priority)
  assert(external.hide_if_tracks_missing and external.furniture.kind=='bed.'..size)
- assert(external.navigation[1].target==prefix..'idle')
+ assert(external.navigation[1].target==prefix..'spread_legs_female')
  assert(external.tracks.male:match('^/Game/AAL/') and external.tracks.female:match('^/Game/AAL/'))
  assert(external.label=='Missionary' and V.equal(external.tags,{'eye_contact','missionary'}))
  assert(external.participant_tags.male[1]=='kneeling' and external.participant_tags.female[1]=='lying_on_back')
@@ -45,6 +80,7 @@ local bad=S.compile({docs[1],{source='broken',data=broken}});assert(#bad.warning
 local incompatible=V.copy(content);incompatible.nodes[1].participants.male.body='female'
 local linked=S.compile({docs[1],{source='incompatible',data=incompatible}});assert(#linked.warnings>0 and #linked.nodes['scenezoi.standing_idle'].navigation==0)
 local snapshot={by_kind={scene_pack=docs}}
+snapshot.by_kind.scene_task={{owner='scenezoi',source='excitement',data=read('packs/scenezoi/tasks/excitement.json')}}
 for kind,file in pairs({tag_dictionary='tags',action_dictionary='actions'})do snapshot.by_kind[kind]={{owner='scenezoi',source=file,data=read('packs/scenezoi/metadata/'..file..'.json')}}end
 snapshot.by_kind.body_profile={{owner='scenezoi',source='male_crotch',data=read('packs/scenezoi/profiles/male_crotch.json')}}
 for kind,file in pairs({material_profile='skin_hair',coverage_attachment='region_attachment'})do snapshot.by_kind[kind]={{source=file,data=read(TEST_CONTENT_ROOT..'/packs/hzoi/profiles/'..file..'.json')}}end
@@ -91,6 +127,36 @@ for id,scene in pairs(graph.nodes)do
 end
 UE={UObject={Load=function(path)return {GetPlayLength=function()return lengths[path]or 10 end}end}}
 local catalog=Catalog.refresh()
+local solo_root='scenezoi.solo_idle_female'
+local solo_idle='hzoi.solo_standing_idle'
+local options={'hzoi.solo_standing_masturbation','hzoi.solo_standing_masturbation_variation'}
+local normal={session_restrictions={allowed_content_ratings={'GENERAL'}}}
+local debug_session={}
+local female={{id='1',body='female',body_age=1,growth_step='Adult'}}
+local StartingScenes=require('SceneZOI.StartingScenes')
+for _,session in ipairs({normal,debug_session})do
+ local restrictions=session.session_restrictions
+ local chosen,n=StartingScenes.choose(catalog.nodes,female,function()return 1 end,nil,
+  restrictions and restrictions.allowed_content_ratings)
+ assert(chosen and chosen.node==solo_root and n==1)
+ local root=Catalog.get(solo_root,session,true)
+ assert(root.content_rating=='GENERAL' and #root.navigation==1 and root.navigation[1].target==solo_idle)
+ local hub=Catalog.get(solo_idle,session,true)
+ assert(hub.content_rating=='GENERAL' and hub.navigation[1].target==solo_root and #hub.navigation==(restrictions and 1 or 3))
+ if not restrictions then
+  for index,id in ipairs(options)do
+   local edge=hub.navigation[index+1]
+   assert(edge.target==id)
+   local loop=Catalog.destination(hub,edge.id,session)
+   assert(loop.content_rating=='EXPLICIT' and loop.navigation[1].target==solo_idle)
+   local climax=Catalog.task_destination(loop,{source_node_id=id,participant_role='female',task_id='excitement',
+    target=loop.task_completion_routes.female.excitement},session)
+   assert(climax.kind=='transition' and climax.duration==5 and Catalog.transition_destination(climax,session).id==id)
+  end
+ else
+  for _,id in ipairs(options)do assert(not pcall(Catalog.get,id,session,true))end
+ end
+end
 for _,size in ipairs({'queen','single'})do
  assert(catalog.nodes['hzoi.bed_'..size..'_aal_frontal'],'External scene did not resolve through its registered metadata')
 end
@@ -132,7 +198,7 @@ local decoded=S.simulation(J.decode(J.encode(packet)))
 assert(decoded.id==node.id and decoded.roster.male=='1' and decoded.roster.female=='2')
 assert(packet.cleanup_layers[1]=='SceneZOI_Prototype_MaleAnatomy')
 Catalog.value.profiles={rules={}};assert(not next(resolved_node('scenezoi.standing_idle').attachments),'No content pack means no optional attachments')
-local example={a='Japanese æ—¥æœ¬èªž \n \t " \\',b=J.array(),c={d=true},n=1.25,z=J.null}
+local example={a='Japanese Ã¦â€”Â¥Ã¦Å“Â¬Ã¨ÂªÅ¾ \n \t " \\',b=J.array(),c={d=true},n=1.25,z=J.null}
 assert(V.equal(J.decode(J.encode(example)),example))
 local circular={};circular.self=circular;assert(not pcall(J.encode,circular));assert(not pcall(J.encode,{[1]=1,[3]=3}));assert(not pcall(J.encode,0/0))
 local Choose=require('SceneZOI.StartingScenes')

@@ -1,0 +1,106 @@
+{
+  "id": "hzoi.bed_queen_sitting",
+  "label": "Sitting Apart",
+  "kind": "loop",
+  "duration": 4.666666666666667,
+  "fps": 60,
+  "tracks": {
+    "male": "/HZoi_660649D8/Animations/Sitting_S0_M.Sitting_S0_M",
+    "female": "/HZoi_660649D8/Animations/Sitting_S0_F.Sitting_S0_F"
+  },
+  "participants": {
+    "male": {
+      "body": "male",
+      "body_age": "Adult",
+      "is_lovable": true
+    },
+    "female": {
+      "body": "female",
+      "body_age": "Adult",
+      "is_lovable": true
+    }
+  },
+  "anchor_participant": "male",
+  "furniture": {
+    "kind": "bed.queen",
+    "surface_height_cm": 0
+  },
+  "expressions": {
+    "male": {
+      "context": "Idle"
+    },
+    "female": {
+      "context": "Idle"
+    }
+  },
+  "gaze": {
+    "male": {
+      "participant": "female",
+      "component": "head",
+      "bones": [
+        "FACIAL_L_Eye",
+        "FACIAL_R_Eye"
+      ]
+    },
+    "female": {
+      "participant": "male",
+      "component": "head",
+      "bones": [
+        "FACIAL_L_Eye",
+        "FACIAL_R_Eye"
+      ]
+    }
+  },
+  "tags": [
+    "idle",
+    "eye_contact"
+  ],
+  "participant_tags": {
+    "male": [
+      "sitting",
+      "looking_at_partner_head"
+    ],
+    "female": [
+      "sitting",
+      "looking_at_partner_head"
+    ]
+  },
+  "navigation": [
+    {
+      "id": "idle",
+      "target": "hzoi.bed_queen_idle",
+      "label": "Return...",
+      "priority": -1000
+    },
+    {
+      "id": "spread_legs_female",
+      "target": "hzoi.bed_queen_spread_legs_female",
+      "priority": 1
+    },
+    {
+      "id": "female_lying_on_side",
+      "target": "hzoi.bed_queen_female_lying_on_side",
+      "priority": 2
+    },
+    {
+      "id": "female_all_fours",
+      "target": "hzoi.bed_queen_female_all_fours",
+      "priority": 3
+    },
+    {
+      "id": "mounted_female",
+      "target": "hzoi.bed_queen_mounted_female",
+      "priority": 4
+    }
+  ],
+  "actions": [
+    {
+      "type": "idle",
+      "actor": "male"
+    },
+    {
+      "type": "idle",
+      "actor": "female"
+    }
+  ]
+}

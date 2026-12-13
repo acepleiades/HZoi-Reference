@@ -7,218 +7,398 @@
   "covered_animations": [
     {
       "source": "HZOI_Standing_idle_MA.fbx",
-      "source_sha256": "e92213c69b88398af9e7c9cf4a5d5044dcd891eb91dd41fae125009d35bb419d",
+      "source_sha256": "39e7dc842559b55cd3248de59b833c10f23b132b94a447384349d2dfeac9f95c",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_idle_MA.HZOI_Standing_idle_MA",
-      "editor_asset_sha256": "4c2d950fd2a75b0b061c59df5e867ba8b93482d694763eb986403705a07ebb39"
+      "editor_asset_sha256": "6c8582b2a28d08b6ecabae64ac2898beab30fe875bfcc97e9e707bf9e0e2f38f"
     },
     {
       "source": "HZOI_Standing_hand_job_F.fbx",
-      "source_sha256": "305c2f9daa34cd8d636f110e0048430e31bd2769310456722d4cc40497c1cde9",
+      "source_sha256": "25895ac5dd22940cfe5ebbae68a0a0fd2441a353870bcaa3069824bdd69d01fa",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_hand_job_F.HZOI_Standing_hand_job_F",
-      "editor_asset_sha256": "25514bd3dcebe08709a098ab0e5bf51480b03cb01ef5665643abf8c25359fb71"
+      "editor_asset_sha256": "b7d10985bf78d303020b85e8d7f119edcdeebea771efeea7de027101c58ec3a3"
     },
     {
       "source": "HZOI_Standing_hand_job_M.fbx",
-      "source_sha256": "148cfcda4ab2baf01690fa4f2b33c1d98276c5f8090d89e90ca7e6a9e9cd8b64",
+      "source_sha256": "2579fa2ddab98a3d93aa5a90288f3b23580073faea462a8a50a4a95f97d191e6",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_hand_job_M.HZOI_Standing_hand_job_M",
-      "editor_asset_sha256": "84ddeea9fed3c28793afd13eb0b492f0d22e5376675e278a7f2ea1b43331fa88"
+      "editor_asset_sha256": "edd809757e850849581aaae6a377b5612bbae274fde29f9c21a33f54313b97ce"
     },
     {
       "source": "HZOI_Standing_hand_job_MA.fbx",
-      "source_sha256": "06a981b24429e1f7b3b6c6354bde48af6038250f960c8856564f6903a1ef66ef",
+      "source_sha256": "d41df15d9c9d0a85c050cb33b8e9fdf8fc8d6fcc2383bdca39b4bb7f30917cf7",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_hand_job_MA.HZOI_Standing_hand_job_MA",
-      "editor_asset_sha256": "3199682ae09fdd6f6a039080f81088898426d0332f6d18cee96291746ad7cd41"
+      "editor_asset_sha256": "7c34fe6864fff6b939c4b5447cb9ea90062b7e040a363b2b81b823f5d264b7bf"
     },
     {
       "source": "HZOI_Male_standing_female_kneeling_fellatio_F.fbx",
-      "source_sha256": "c3d2473edefe57ae0d58bb01e2ca3d78e4b75b95dce0f9bd5f57dfdab4246723",
+      "source_sha256": "d9bcf9dfd9451ffe307c5292bf4e00884f21d535aa83de20cc2148d95bceeb2e",
       "asset": "/HZoi_660649D8/Animations/HZOI_Male_standing_female_kneeling_fellatio_F.HZOI_Male_standing_female_kneeling_fellatio_F",
-      "editor_asset_sha256": "59d620706207866fbf069765bc01a8b58cef5057689a37beaab9b42064fa97d7"
+      "editor_asset_sha256": "c8c239cf975f893566a53362e9b566774e594ca0874dbd53494f220a4a492f82"
     },
     {
       "source": "HZOI_Male_standing_female_kneeling_fellatio_M.fbx",
-      "source_sha256": "ccab1a880c879fec1decc871105f67fb98efc058757226918857e73dbfaa9c7f",
+      "source_sha256": "58352b3da67ea0e696504c5f8ef51d939b449ba0146ef8ae44c35fcf6276fa71",
       "asset": "/HZoi_660649D8/Animations/HZOI_Male_standing_female_kneeling_fellatio_M.HZOI_Male_standing_female_kneeling_fellatio_M",
-      "editor_asset_sha256": "ef979aff3ea55a0ff855284af855e0aa884a9f93a73d477cce73863a65b76cf6"
+      "editor_asset_sha256": "0423ef880ab9a89c40308c0f0285fdb14fc0f942d86902e20439c433dc3bad52"
     },
     {
       "source": "HZOI_Male_standing_female_kneeling_fellatio_MA.fbx",
-      "source_sha256": "830749338a6fa604f60393464b681208b4fc59a0eb579850795b6b0a1326af4e",
+      "source_sha256": "4ba1f380f3f3b08dad833c898d52af5ed9748b4b627ac7bde338cbf594455250",
       "asset": "/HZoi_660649D8/Animations/HZOI_Male_standing_female_kneeling_fellatio_MA.HZOI_Male_standing_female_kneeling_fellatio_MA",
-      "editor_asset_sha256": "6163989ab5ad7b149cfbdb9bbc0d2571535a9b4998b0d6c93b54216ee64bc8c3"
+      "editor_asset_sha256": "d42ea596ef7f308184ad90d220a73c86e8aae0a725a1f81132064ebcbfd0ad44"
     },
     {
       "source": "HZOI_Standing_rear_sex_F.fbx",
-      "source_sha256": "24a3bb3fdfaa34ec30c607112c551cdbc527572cbe6d093fdfbf214e308446c3",
+      "source_sha256": "c0beb00660bb651c53e0ac367b06a8352a8464f5b3247e2a3771cf5fe67683d9",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_rear_sex_F.HZOI_Standing_rear_sex_F",
-      "editor_asset_sha256": "6d8f86c1240b536a6ab8563cb349f38a98cb18187dd5ae01bb890cbcc336710f"
+      "editor_asset_sha256": "8f9db7ddf274d5db5f49e9560582df9c5d5ad703aa0daca6e1a3dd6d0681b657"
     },
     {
       "source": "HZOI_Standing_rear_sex_M.fbx",
-      "source_sha256": "f56856d94141f6f9e21b80e0e562018da3844405c03593e397ec785dbb722a53",
+      "source_sha256": "4ad5cfd1b0434d78218acfaed58198dd5830614c37467398e4acdc9c2aa1cba5",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_rear_sex_M.HZOI_Standing_rear_sex_M",
-      "editor_asset_sha256": "fdafc3e7716a3cead37bf8d8cc6802a02dfc1277a883ba7c8bcb4af9ed503b3e"
+      "editor_asset_sha256": "6c39ab6c1e24667f206d382ba607f6310f11d9e23e84981ec4c860f072172b4d"
     },
     {
       "source": "HZOI_Standing_rear_sex_MA.fbx",
-      "source_sha256": "d2de30764a785e966765067a57376a1b8b9ea6287a0b4d4524689cc5aaec68f2",
+      "source_sha256": "533244f77101db50cbc06ac5b2bed6eaa23d03c684d4d5a13e57b40431b3387e",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_rear_sex_MA.HZOI_Standing_rear_sex_MA",
-      "editor_asset_sha256": "2c9fc34ab2200afffeb7aa4f675bd72a6c6986937814929c38795668b9e81dd6"
+      "editor_asset_sha256": "758fbd0f330f4a8679156771c95afe5cfb0a8b2f63d57e8a1fbcf1f0a26ad072"
     },
     {
       "source": "HZoi_bed_idle_MA.fbx",
-      "source_sha256": "98476af2862bcb0b183940514714c142b3a121ded376324814a1b39013d7226e",
+      "source_sha256": "aa7010deb7727fb97629ad0181bd3a2db242e2774e13485fde757d686feb621a",
       "asset": "/HZoi_660649D8/Animations/HZoi_Bed_idle_MA.HZoi_Bed_idle_MA",
-      "editor_asset_sha256": "a17ad5bedd1632fed871edfeb2a3f84bc5dd6e3618ad9de92cd4005892aff6fb"
+      "editor_asset_sha256": "cfb8c673a519812b6ab38abe49647c454306c2160b7e2e3ef2c855e27f5a68d2"
     },
     {
       "source": "HZoi_bed_fellatio_F.fbx",
-      "source_sha256": "1fc6e23b056138a6d0ad3eecd20b7cb5573fd45b53b038adb6a85a572720ddf4",
+      "source_sha256": "1940c5c7a4432794f86414e44304dcc89fafde0c55a4e43e5351e1a4e42b0ee1",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_fellatio_F.HZoi_bed_fellatio_F",
-      "editor_asset_sha256": "02b309fbb26c323b63a8c8d6eb9d22bf8dae9e6a04ff3dac14a07eef99d73e0a"
+      "editor_asset_sha256": "c8b80e29e2ae54b70a4f3e524f72bca308a07aa3e9d0dc56a6c7c816b881a32f"
     },
     {
       "source": "HZoi_bed_fellatio_M.fbx",
-      "source_sha256": "6e8e104b75ffccccdc787819144add139bafe8dc12d4e23c9504bd1c67d8bd3c",
+      "source_sha256": "adcd778aad421b667bc6eda3d18c89a6be09f14a618f5cdc07cb1b189b7f10f3",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_fellatio_M.HZoi_bed_fellatio_M",
-      "editor_asset_sha256": "4091464829905de83f6fe2119304a5ce20f46f89b9dee40029e95db5afabcf16"
+      "editor_asset_sha256": "681ed3795501dac80542cc022202f7791deeffc04d3b762401ec5aaebb3993fc"
     },
     {
       "source": "HZoi_bed_fellatio_MA.fbx",
-      "source_sha256": "b35440441ec29b95ab8e0a4685be516d228d924abe02d16d625e7297743e139c",
+      "source_sha256": "c7abab9b51e6aee218a4b8087fc5ccfe768e65ee77cea1fd3af8d290ca37a90e",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_fellatio_MA.HZoi_bed_fellatio_MA",
-      "editor_asset_sha256": "611864a69c559984062198c730a9cffed778dacd9960c5f63fa52033a4f78993"
+      "editor_asset_sha256": "22c2760ec9af065823292f8d2d87243e857f92544b6bc90a0dd4d73bd2daec4b"
     },
     {
       "source": "HZoi_bed_female_mounted_sex_kissing_F.fbx",
-      "source_sha256": "1729bd681a6b16bad866ef2bb184b01ea3b6c1f14c81f88139058e3d069c877b",
+      "source_sha256": "e3380ef982af801ed26e8919e35c3fdb1b7bc038fff6ea13ff8a07deca2f1c3d",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_female_mounted_sex_kissing_F.HZoi_bed_female_mounted_sex_kissing_F",
-      "editor_asset_sha256": "19cb13f3c77c0bed7e529e4ea18ef30c51c3df6da2205222596bc011ee6016ef"
+      "editor_asset_sha256": "d4d4a0f487a3d71a0924145709ff20d80dd55dccffa34c8de4f0b463a069e15d"
     },
     {
       "source": "HZoi_bed_female_mounted_sex_kissing_M.fbx",
-      "source_sha256": "3a86c76719ab775cd912ac793a81e8eab3248d9a9fba7914a8d4128fcde41dbc",
+      "source_sha256": "fabaeab981c21b377bafc94e29dd2ff8710b09a5992ae395ae2537e88b97e2ea",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_female_mounted_sex_kissing_M.HZoi_bed_female_mounted_sex_kissing_M",
-      "editor_asset_sha256": "4cb8f7547123776bcde159a1d35a9e08be7772d9c73857a808d4a5828637c292"
+      "editor_asset_sha256": "13919ba90ca602269bade47208db86ffceaf07307954361bbcabd7782fac28eb"
     },
     {
       "source": "HZoi_bed_female_mounted_sex_kissing_MA.fbx",
-      "source_sha256": "446ade4bc097ad1cdc4e1cef1475ab0384de9dc0ac39bdba86a32ea4c5a49860",
+      "source_sha256": "d53efb22287d69db5224f74bfdd7954e5783ea6d4a0d4dcbe3bb210b30d561c1",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_female_mounted_sex_kissing_MA.HZoi_bed_female_mounted_sex_kissing_MA",
-      "editor_asset_sha256": "e0092c7399ed7c2843b04bd787cf1193ea0ed6d2d840686c3f9183375482e434"
+      "editor_asset_sha256": "7ad0a8b1ddd22efc125376cbaf5f0f016296da03236a5c6627aca4a06d51f85c"
     },
     {
       "source": "HZoi_bed_handjob_F.fbx",
-      "source_sha256": "21777f4bd3b75cf0486d2f0358b2089d1e1848b1ccf75e52c9873feee0548e6d",
+      "source_sha256": "05edb0fd241f783cef008de2c922d41586cfd6f8935ad0b82f2c9bf67fb7032f",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_handjob_F.HZoi_bed_handjob_F",
-      "editor_asset_sha256": "b42812fcac478b6735d0fb87473b2c895d15d068cb0a27803fe86b78efeaf87c"
+      "editor_asset_sha256": "9ee419015f3c2b32b0154d39459c86d420212e451f14193a237a1aab52d46380"
     },
     {
       "source": "HZoi_bed_handjob_M.fbx",
-      "source_sha256": "454db5b4457714df8d950bae8a52590cf016bff39769d6051f80cb3b9c26548e",
+      "source_sha256": "d370a65a00fce56c598f5d14370e271810862c2dea241655b0cb72d17d230153",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_handjob_M.HZoi_bed_handjob_M",
-      "editor_asset_sha256": "e908e0e358afff795944f0c167cc370c3074e3fc07a34bb352344aa9a4baab28"
+      "editor_asset_sha256": "f49622de486ca3e786d7f7fbca86b90578b30b3de5834d14a21fead04194899d"
     },
     {
       "source": "HZoi_bed_handjob_MA.fbx",
-      "source_sha256": "fcd1a7358dc5e6550d84dff21a7cdb62ab86a0e6ffacc8421f35e4cf00d8f202",
+      "source_sha256": "4aee43d39d6e1a76ec30ea452a46727e52a805c78df84a39ec8e7bc13612e7aa",
       "asset": "/HZoi_660649D8/Animations/HZoi_bed_handjob_MA.HZoi_bed_handjob_MA",
-      "editor_asset_sha256": "6be51895e00fb80b4d0b58fd15ed8a2377ea044df06a9a405397acea7a68452c"
+      "editor_asset_sha256": "176ef5049140105f3196494939b8142d75f4ecb4503c44b0a0335478cf6d7743"
     },
     {
       "source": "HZoi_sofa_fellatio_F.fbx",
-      "source_sha256": "265ba6829ac01af12113d8155788899a1492b0234c1457d0924990d8df5a7515",
+      "source_sha256": "fae84f18db14de7a0c93bccd9b6b68eab5d376adffaa3eea0a2aba31f579b064",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_fellatio_F.HZoi_sofa_fellatio_F",
-      "editor_asset_sha256": "d2e51e95ac509f866df59c37ee6a99c4105db4ea5955bbb571611ce37b95e682"
+      "editor_asset_sha256": "45015a2bc1c2af1de50b5e6dc211a9d6a28eddd178a8c6ab3621dff512c4c04d"
     },
     {
       "source": "HZoi_sofa_fellatio_M.fbx",
-      "source_sha256": "bb8ac8be8e269ce1b8f227881209855c5031294c1efdb6838904a2bb7693a9ee",
+      "source_sha256": "adc806ed4288c9ab8229421fda4b37d758f7cf6cff80a610e2b9602b6a38a506",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_fellatio_M.HZoi_sofa_fellatio_M",
-      "editor_asset_sha256": "b19c4de1cdaa5231d9a9f118597c6d5bbda6225d949e817942f49361237468b0"
+      "editor_asset_sha256": "a32808aab577b0a918dcf156527aca4a69d1371f2aa32ac66ea77cef29725ce0"
     },
     {
       "source": "HZoi_sofa_fellatio_MA.fbx",
-      "source_sha256": "1e70be6e620baa9bbc793250dc9936d276f09e39528ce3a885a8986f61721961",
+      "source_sha256": "83d507982d87cc3676902c2417e49d979e3f079d9d459b6f49c3548128e146cc",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_fellatio_MA.HZoi_sofa_fellatio_MA",
-      "editor_asset_sha256": "19a171acaf540f3c09efbffcb5d72537ac23a9a139f9d71a730557dfd1426530"
+      "editor_asset_sha256": "90c9424e571a1af3fa57e6e1dd2a2f4f4ccf2850b6cb048aec29c812b21451bf"
     },
     {
       "source": "HZoi_sofa_handjob_F.fbx",
-      "source_sha256": "9e41bf34ffe6ed99a002f81a2207fc1572df5ee8422b367cd234a4e8afef8100",
+      "source_sha256": "8a349e8aec925f1e63f3fe362068253054bf1adf9c4055f4b45b3c543ca7605c",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_handjob_F.HZoi_sofa_handjob_F",
-      "editor_asset_sha256": "f8352fa5abd50149c5e49ed0acccb4d9ddf144f7f4950c3a8d44bbca0edaa8c6"
+      "editor_asset_sha256": "dda913b2a91570057658605d0797fab8893859c89959f188302186661860625b"
     },
     {
       "source": "HZoi_sofa_handjob_M.fbx",
-      "source_sha256": "908ae324d54422bb87a32bf7549d8c67bd0accbb1ee3436e30c0c298c93a1ace",
+      "source_sha256": "d7bf6967f395a28140db7a5125e30b49383bbb7258d4bb837bd85499b66ba81c",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_handjob_M.HZoi_sofa_handjob_M",
-      "editor_asset_sha256": "483631257a4934a0d3b691be00d3abf93b54913f878dd0b16608312a22ff4da1"
+      "editor_asset_sha256": "e24b434d0450b48a4123e95983d7525b8af9914a3e74ded695783df5d76838d2"
     },
     {
       "source": "HZoi_sofa_handjob_MA.fbx",
-      "source_sha256": "daf55fdd57fd0cb88f78ee6242c10dd31332a5683269c01aa31f8b3c6bdeacfd",
+      "source_sha256": "23211f2af692ab221adc375a092709ecf63ac697a4a93ed846bebf99eefd651e",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_handjob_MA.HZoi_sofa_handjob_MA",
-      "editor_asset_sha256": "87841ff52da9058bff44929d007c85bbbf65bbd8a5e6167016463a8350f05091"
+      "editor_asset_sha256": "5888e1ff0e6afc31c7ed1a5baf888c67876217cc9943c6276850d44e6ae7e2a4"
     },
     {
       "source": "HZoi_sofa_idle_MA.fbx",
-      "source_sha256": "df8e6e5ab1ad4fb563f57b6e8eb0586dc3550e675d09057f524d619e7e27f57e",
+      "source_sha256": "0332ffa9f25414f3b28671a431c296a3d19bf0e392dbcb4c5a4b58e28fe26378",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_idle_MA.HZoi_sofa_idle_MA",
-      "editor_asset_sha256": "c20143d41d1afcfcf2502cd1e1044564cbe7f69ec4abbcb88ee4b223815bd30f"
+      "editor_asset_sha256": "2c4d3cc4a8283ba05eb002c611c458648e5572926e7248879d75ef85b95ccba2"
     },
     {
       "source": "HZoi_sofa_rear_sex_F.fbx",
-      "source_sha256": "0bed1193955763fcce157247922064db488adf7525385ac28b03417a164d2907",
+      "source_sha256": "f4bf24dd2c67a723e17b553b35df3a86c9c45469d18487ecff4bbc26d7cb9e3f",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_rear_sex_F.HZoi_sofa_rear_sex_F",
-      "editor_asset_sha256": "1ea98be75d54f572a0056518b30c160a99d9f4c4b0d8317f49b4e5ffbf38c455"
+      "editor_asset_sha256": "ad52cd4e9be90703eabd4160110e3e520b58b2b032ad58e8b7b78ad3349791d5"
     },
     {
       "source": "HZoi_sofa_rear_sex_M.fbx",
-      "source_sha256": "f7812087db28b0fa7becaaca02248a737282e5ef2bd6a979388c7481d0b79f5b",
+      "source_sha256": "8d449c02479a15550d077354fe692ae87bd7686984e58d7796668834b8974865",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_rear_sex_M.HZoi_sofa_rear_sex_M",
-      "editor_asset_sha256": "a4526adcd16a8a78d87233480af4158a199305ce70705565bb009ee05b9829e2"
+      "editor_asset_sha256": "7befa6b65de2e0f8ffafff1d4e1a082ba4a8ce7a82e653984775ad8e2494090d"
     },
     {
       "source": "HZoi_sofa_rear_sex_MA.fbx",
-      "source_sha256": "caf9bcf4a894807d523c7eb7800f24a06558e214fc78d523f318334805a4b2cf",
+      "source_sha256": "f6cdb29562bdf51784976d17743c2bceb3c98690e688da2a25c67aa335705627",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_rear_sex_MA.HZoi_sofa_rear_sex_MA",
-      "editor_asset_sha256": "9f2942c3d9043aedddfa3fdbf022ea93b934e3d62b358d9dd278beca4d048b88"
+      "editor_asset_sha256": "ca923b3493c615d2d8ec42fdf36c95826520a5747a4567daf103551b1f0db373"
+    },
+    {
+      "source": "FemaleAllFours_S0_F.fbx",
+      "source_sha256": "ba477be4e8739768a0f594452a2d34835bf1231ec8cc69043c178de4d1ab37b3",
+      "asset": "/HZoi_660649D8/Animations/FemaleAllFours_S0_F.FemaleAllFours_S0_F",
+      "editor_asset_sha256": "1c22440c265485881444a7b081c1198ee2b1571d6ae38a138646d119a9aa039c"
+    },
+    {
+      "source": "FemaleAllFours_S0_M.fbx",
+      "source_sha256": "2c4530e26558e63e133406aa499cfe7d5488c060585bfa36c19a3d3b5156d22b",
+      "asset": "/HZoi_660649D8/Animations/FemaleAllFours_S0_M.FemaleAllFours_S0_M",
+      "editor_asset_sha256": "757786a5da9cbf245ef60ae552b3aecf950d6e72b06b8e509d0964217c9cb1bd"
+    },
+    {
+      "source": "FemaleAllFours_S0_MA.fbx",
+      "source_sha256": "ea033aa1b6e28bd733b1162c6667b92becf50fac622a6edba89d8f87139ede3a",
+      "asset": "/HZoi_660649D8/Animations/FemaleAllFours_S0_MA.FemaleAllFours_S0_MA",
+      "editor_asset_sha256": "74e252d02567b997c2fdb7057ad042d52480e9e94a0011d331882114c2aec36b"
+    },
+    {
+      "source": "FemaleLyingOnSide_S0_F.fbx",
+      "source_sha256": "84032cbebfd450ad3cbebbf08fae9c0568492346e30ca998e6dce6ab6401856a",
+      "asset": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_F.FemaleLyingOnSide_S0_F",
+      "editor_asset_sha256": "580fd0c0e48d817fcc370d9a69e9617abee11909fde6a2077dbd4c903061b1dc"
+    },
+    {
+      "source": "FemaleLyingOnSide_S0_M.fbx",
+      "source_sha256": "06131c306f515a6d10e80de04c7eadf48b8d8e444d13945572887e0842a7f0e7",
+      "asset": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_M.FemaleLyingOnSide_S0_M",
+      "editor_asset_sha256": "baa101a29fa23ea574cb38c161c3925893b5ae601f0b67bc90cc787a3ab7e0e6"
+    },
+    {
+      "source": "FemaleLyingOnSide_S0_MA.fbx",
+      "source_sha256": "e49f5a2f6289b5a81ef38fda1afe2b65c8af14256a49e83faf3affc19d6c1064",
+      "asset": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_MA.FemaleLyingOnSide_S0_MA",
+      "editor_asset_sha256": "f2131c26cf862ee1fb841cd7437e966249bfd36766dd341fa9bf41dbb0e1dc8d"
+    },
+    {
+      "source": "MountedFemale_S0_F.fbx",
+      "source_sha256": "54dbc66bc23c252e88d8079bc5c079b07abc2bfef9dd1058c1706e0915d436a9",
+      "asset": "/HZoi_660649D8/Animations/MountedFemale_S0_F.MountedFemale_S0_F",
+      "editor_asset_sha256": "117d02a55ad2a5e091ffe9ace171f89a7ccdb15022416e10e7230f761d418bf9"
+    },
+    {
+      "source": "MountedFemale_S0_M.fbx",
+      "source_sha256": "9a8d403b5380e76694057873bd571d5d67e8a6b93ca48be6b023e1c3606fdd7c",
+      "asset": "/HZoi_660649D8/Animations/MountedFemale_S0_M.MountedFemale_S0_M",
+      "editor_asset_sha256": "1feb30947de9c0fa7ed75ec94c3aa3cc61add3b782c8747598789f8b697e2ccc"
+    },
+    {
+      "source": "MountedFemale_S0_MA.fbx",
+      "source_sha256": "fe39e5d8588f3e2b2f7c5dec3ee01fe88de19655d677f8e30bf624186881b2ec",
+      "asset": "/HZoi_660649D8/Animations/MountedFemale_S0_MA.MountedFemale_S0_MA",
+      "editor_asset_sha256": "95b4b0a7f853fc4f79a933fdd13b81eb1e008b3a5e9b5e6412ee3853db7ae57e"
+    },
+    {
+      "source": "ReverseMountedFemale_S0_F.fbx",
+      "source_sha256": "28591e3598ae62f340eebf4492ec0f21e177355b3b95dd87e38f6ad83bc67f0a",
+      "asset": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_F.ReverseMountedFemale_S0_F",
+      "editor_asset_sha256": "0990f781f3ed664292fbb44ac3cf3daa8c5583d949615667d86e879b1340eefb"
+    },
+    {
+      "source": "ReverseMountedFemale_S0_M.fbx",
+      "source_sha256": "42e2b10c1bdf3c0ccbb04e6b5fbc74ad532a3e0768bc9041735f9efb2cab1abc",
+      "asset": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_M.ReverseMountedFemale_S0_M",
+      "editor_asset_sha256": "66835648627f90c52af92017f9e17c3ba8d9c31aad7a4d98e184a79f5383671d"
+    },
+    {
+      "source": "ReverseMountedFemale_S0_MA.fbx",
+      "source_sha256": "e2ca344e58613f65d196dd2cba3f5e4874e56b53a099091579d52b7c99d9840c",
+      "asset": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_MA.ReverseMountedFemale_S0_MA",
+      "editor_asset_sha256": "986305b44566841d451f5c14ce5b33fcd208fbf037cb6e02e09ae2dfb862962b"
+    },
+    {
+      "source": "Sitting_S0_F.fbx",
+      "source_sha256": "8bc35046f0494475fef381082647052c29b04c1621997b886a2829043433c276",
+      "asset": "/HZoi_660649D8/Animations/Sitting_S0_F.Sitting_S0_F",
+      "editor_asset_sha256": "069d712b3c7eddb3dec69978df1e6f1e28e5370a5e494d4c3140a579209bb3b9"
+    },
+    {
+      "source": "Sitting_S0_M.fbx",
+      "source_sha256": "c05170e07e7f7873252f2e2650679f3f96b88c8d3be6df490f5f71a29ece6dbb",
+      "asset": "/HZoi_660649D8/Animations/Sitting_S0_M.Sitting_S0_M",
+      "editor_asset_sha256": "2ddc3f20d99229d388a4a984691d09d3fdd3aebf982696c3d5b95cf99c536a44"
+    },
+    {
+      "source": "Sitting_S0_MA.fbx",
+      "source_sha256": "8d89a41e26b5ffba62b94ff118fc104c1685213db16aad7f5bced4c77f735bc8",
+      "asset": "/HZoi_660649D8/Animations/Sitting_S0_MA.Sitting_S0_MA",
+      "editor_asset_sha256": "f5bfbab2ffb67694ffeb77a8d485dfc0c8631bcc54c2b98c3fec7d5db5a5899b"
+    },
+    {
+      "source": "SpreadLegsFemale_S0_F.fbx",
+      "source_sha256": "d9e65d36ebf69eeb34ae3d6e2e6907c9d4f60927a27b88e93510a66feb9e848f",
+      "asset": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_F.SpreadLegsFemale_S0_F",
+      "editor_asset_sha256": "79773bb32d7003871aff3d4249d44bb0133b50a6163d8eacff460cd591b77002"
+    },
+    {
+      "source": "SpreadLegsFemale_S0_M.fbx",
+      "source_sha256": "f4481c745c38a07e2b2f6cfaa6d32b2b90d1c0c1c970e05e2cb2ac721f809028",
+      "asset": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_M.SpreadLegsFemale_S0_M",
+      "editor_asset_sha256": "121884456efa977d5090d7178e555b7ccc9dfaee640739036c6eeab991e30037"
+    },
+    {
+      "source": "SpreadLegsFemale_S0_MA.fbx",
+      "source_sha256": "65d45e76f3e4d4c57abda95afd5bd9e602a0324bf11539fa79fbf4637503d24e",
+      "asset": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_MA.SpreadLegsFemale_S0_MA",
+      "editor_asset_sha256": "5781fd4b35897e35201e6401c8ce8a83292791935c1a50dfc3656594f0756249"
+    },
+    {
+      "source": "KissingRubbingClitoris_S2_F.fbx",
+      "source_sha256": "cb435124f6d84487f332357dc85bf9949f54043bce4544441fa932787a5931c5",
+      "asset": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_F.KissingRubbingClitoris_S2_F",
+      "editor_asset_sha256": "202ad1a56d626053c02c48f5c764121bc7af7708b7a09858e476fab932cee263"
+    },
+    {
+      "source": "KissingRubbingClitoris_S2_M.fbx",
+      "source_sha256": "14e5af4660d9cbbaa7b21f3e21965e2905ca55c48d5b744f37de14ce4ab8f945",
+      "asset": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_M.KissingRubbingClitoris_S2_M",
+      "editor_asset_sha256": "13449b57843e1338c92037f17c4229a4a07c6c093a2d3a821cb322f1174ca203"
+    },
+    {
+      "source": "KissingRubbingClitoris_S2_MA.fbx",
+      "source_sha256": "3ae4c68b21c7cdc78967cd8061a4b66ee7ccae7469498097f12eff75a28aea32",
+      "asset": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_MA.KissingRubbingClitoris_S2_MA",
+      "editor_asset_sha256": "15d3cf27507f21d0043d8c893667f166dbdd1322e52ab70d13342ebb7f9a96c8"
+    },
+    {
+      "source": "LyingRubbingClitoris_S2_F.fbx",
+      "source_sha256": "94e4f55d7b3c3ab6406d3518bb9e7d055b71379d0a082efd61d3c3c8d598615c",
+      "asset": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_F.LyingRubbingClitoris_S2_F",
+      "editor_asset_sha256": "881d0cf85eab2904ce3700397c05188cb8af2f441c82f76cfae58e05fb74fbcb"
+    },
+    {
+      "source": "LyingRubbingClitoris_S2_M.fbx",
+      "source_sha256": "a700234ad10e27224d5d2b85cf3593ebe8cae024a1b06bea89e2d65661dbf8f9",
+      "asset": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_M.LyingRubbingClitoris_S2_M",
+      "editor_asset_sha256": "ac5ed89aa8740ab99ae9d33aab0fa9352b0e7455b8061c1dc7c599feeef7bf8d"
+    },
+    {
+      "source": "LyingRubbingClitoris_S2_MA.fbx",
+      "source_sha256": "42168485295c2486255da3791373bde9a9ec2b063bd0cc2b15d931934820b1cd",
+      "asset": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_MA.LyingRubbingClitoris_S2_MA",
+      "editor_asset_sha256": "5c212842d06fc41b13d5a6473f4d2a5ba93725691f43512c3f69d12a6fe579a1"
+    },
+    {
+      "source": "SpooningSex_S2_F.fbx",
+      "source_sha256": "1dc0b97f3407b56f4462b3f3fd864b6d28d047127960c4fbf1581b3fa265fded",
+      "asset": "/HZoi_660649D8/Animations/SpooningSex_S2_F.SpooningSex_S2_F",
+      "editor_asset_sha256": "d7fcce29a362f20ede4e38c3da99d0e1d81285ea5b10b256f95f3071ee196c96"
+    },
+    {
+      "source": "SpooningSex_S2_M.fbx",
+      "source_sha256": "b979c73274306a0fcc3070f59ec1783a943b58ebb20b61324dd0f930f75eb097",
+      "asset": "/HZoi_660649D8/Animations/SpooningSex_S2_M.SpooningSex_S2_M",
+      "editor_asset_sha256": "83c7ae5060d3ae024b6c14e225935127113229abbb84d782d9160183fc095bf2"
+    },
+    {
+      "source": "SpooningSex_S2_MA.fbx",
+      "source_sha256": "4c375aafa4ce9db3860f232f5a60a1a44fd26e3b2453e47044185dd85831bf83",
+      "asset": "/HZoi_660649D8/Animations/SpooningSex_S2_MA.SpooningSex_S2_MA",
+      "editor_asset_sha256": "986a1ee59811c46374e1d12be042aa0cd6bddd23b552a1269763aae5a32e45a9"
+    },
+    {
+      "source": "45_StandingMasturbation_S1_F.fbx",
+      "source_sha256": "ed675bce72e124cf864dd610ecdf86360df8bae0a33edc42cd3d150a4cc46cf0",
+      "asset": "/HZoi_660649D8/Animations/45_StandingMasturbation_S1_F.45_StandingMasturbation_S1_F",
+      "editor_asset_sha256": "776e110ef463c1280ffa9db1b8ce42a6974af8e481ea6b684d31958b40b9d617"
+    },
+    {
+      "source": "45_StandingMasturbation2_S1_F.fbx",
+      "source_sha256": "ba13b15a5228cb9551bc3ff7e4c277bb422699cd5a3804fb3ef7b126a0c07492",
+      "asset": "/HZoi_660649D8/Animations/45_StandingMasturbation2_S1_F.45_StandingMasturbation2_S1_F",
+      "editor_asset_sha256": "f9a7d7fb96eba0ac6dc86ba9c0901b3e7b61fcabc6bfdbbadf44c30c3cc5b5c5"
+    },
+    {
+      "source": "45_StandingMasturbation_Climax_F.fbx",
+      "source_sha256": "f8413cfebf45a13d0226ec6e3b5575c00109b66e402c93d7d4970cd51a325640",
+      "asset": "/HZoi_660649D8/Animations/45_StandingMasturbation_Climax_F.45_StandingMasturbation_Climax_F",
+      "editor_asset_sha256": "3e0761ac3dc5327faef3ff72e01db7d28fead71d3c4473de68462b5884d36209"
     }
   ],
   "excluded_animations": [
     {
       "source": "HZOI_Standing_idle_F.fbx",
-      "source_sha256": "50d72e5169464d330ff10c97fc80e8ae7380f237dc531dcfb221c86e3ef59dc1",
+      "source_sha256": "9840be5a0c13f7ad7a0f867fe247aacdb94173068765b422e9bf42759e583185",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_idle_F.HZOI_Standing_idle_F",
-      "editor_asset_sha256": "378ee19f6e88d415d4cd96845d76812adab9c47e3468adcc65e68514b6424ad0",
+      "editor_asset_sha256": "24cec46330c0e20f0a598846e3c12ed5ebfc874fa285ea5019a804c1178a30d3",
       "license": "GPL-3.0-only",
       "framework_asset": "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_F.SceneZOI_Standing_idle_F",
       "reason": "Same underlying body motion as the SceneZOI GPL-distributed copy; existing grants, including earlier covered versions, remain separate."
     },
     {
       "source": "HZOI_Standing_idle_M.fbx",
-      "source_sha256": "ec12f54bcffbc9159b29b6c4a15d49963ed0c71bfdca93d8efd39c64891d6678",
+      "source_sha256": "5d5706e3234697dd57561c9c7080e90a0f09b3b73c26470552c306abdb0f10db",
       "asset": "/HZoi_660649D8/Animations/HZOI_Standing_idle_M.HZOI_Standing_idle_M",
-      "editor_asset_sha256": "18eb5375dc04123a9f25ae66693d4e79ebb02191a92957ba498453feaf3e978c",
+      "editor_asset_sha256": "67b4b64f63f992a7659d36df94386c1120d6af48c7359731f188a64f326b8a09",
       "license": "GPL-3.0-only",
       "framework_asset": "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_M.SceneZOI_Standing_idle_M",
       "reason": "Same underlying body motion as the SceneZOI GPL-distributed copy; existing grants, including earlier covered versions, remain separate."
     },
     {
       "source": "HZoi_sofa_idle_F.fbx",
-      "source_sha256": "00540273af807dcc8e3cdaf4a87d78c0df1530bfc7b38454d7ba18614f8f924c",
+      "source_sha256": "2b99a9fa2298e860af2b899289cb1d4eb1e316065c6522e560d6801deed414e9",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_idle_F.HZoi_sofa_idle_F",
-      "editor_asset_sha256": "45534dfbb2e932321c8d98c577d359b043b36f06398422db87999110f1ae1f0e",
+      "editor_asset_sha256": "abb769ec7ea92e018f94ae2daa629e0953e2dd581ef29de2d24f51277b26b921",
       "license": "GPL-3.0-only",
       "framework_asset": "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Sofa_idle_F.SceneZOI_Sofa_idle_F",
       "reason": "The author grants this sofa body idle motion under GPL-3.0-only alongside its shared neutral SceneZOI copy; the identical HZoi copy is excluded from the restricted original-motion license."
     },
     {
       "source": "HZoi_sofa_idle_M.fbx",
-      "source_sha256": "0930b91fa15b8d18dedf458e5974fd2fc840681ba5bd31ab4ad8b81c2b40baf0",
+      "source_sha256": "36f7548dc6d87bd94b08562c0b9f21cde9a21ef2dc7fad552929fd180cbd7e60",
       "asset": "/HZoi_660649D8/Animations/HZoi_sofa_idle_M.HZoi_sofa_idle_M",
-      "editor_asset_sha256": "1292cffd64102e35bd83ebc01196ada14f3c4de56e8f9d918e26f17495ff72e1",
+      "editor_asset_sha256": "aab4c0696bb2f0e3e8a4e525d4b2d879b2852283f897cb8b5440412ca4d3eff9",
       "license": "GPL-3.0-only",
       "framework_asset": "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Sofa_idle_M.SceneZOI_Sofa_idle_M",
       "reason": "The author grants this sofa body idle motion under GPL-3.0-only alongside its shared neutral SceneZOI copy; the identical HZoi copy is excluded from the restricted original-motion license."

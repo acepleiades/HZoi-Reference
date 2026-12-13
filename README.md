@@ -2,14 +2,16 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-This authoring snapshot uses the **HZoi 1.4.1** asset set. Pair it with a
-SceneZOI build that supports native pair eligibility. Scene roles require
-an Adult body, and SceneZOI checks inZOI's IsLovable condition for paired
-Suggestive and Explicit scenes.
-It contains all 18 standing, bed and sofa scene definitions, the supporting pack data,
-34 rest-pose animation placeholders, the 9 supporting ModKit assets, and
-silent replacements for all 702 proprietary audio sources. The original
-animation motion and recordings are not included.
+This authoring snapshot includes the current **HZoi 1.6.0** definitions
+and the follow-up Adult body eligibility changes from HZoi commit
+`b3dda2b`. Use **SceneZOI 1.11.0 or newer** for the updated expressions.
+Scene roles require an Adult body, and SceneZOI checks inZOI's `IsLovable`
+condition for paired Suggestive and Explicit scenes.
+
+Explore all 41 scene definitions across the standing, solo, single-bed,
+queen-bed and sofa branches. The repository supplies 64 rest-pose
+AnimSequences, 9 supporting ModKit assets and silent replacements
+for all 702 audio sources.
 
 For authoring help and collaboration, join the
 [OStim/SceneZOI Community Discord server](https://discord.gg/RECvhVaRcU).
@@ -21,7 +23,10 @@ For authoring help and collaboration, join the
   explains why each feature is used and what to test in your own pack.
 - Open the [pack manifest](packs/hzoi.json) and [scene files](packs/hzoi/scenes/).
   Each scene has its own file. The manifest adds paths from SceneZOI’s
-  standing, single-bed, queen-bed and sofa hubs.
+  standing, female solo, single-bed, queen-bed and sofa hubs.
+- Follow the [female solo hub](packs/hzoi/scenes/solo/solo_standing_idle.json)
+  and [a solo loop](packs/hzoi/scenes/solo/solo_standing_masturbation.json)
+  to see how task completion plays a one-shot and returns to the chosen loop.
 - Use the [queen-bed hub](packs/hzoi/scenes/05_queen_bed_idle.json) for furniture
   and the [optional queen-bed scene](packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
   for conditional animation tracks. That scene references Ace Animations

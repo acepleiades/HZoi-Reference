@@ -12,19 +12,23 @@
     {
       "id": "neutral",
       "label": "Return...",
-      "target": "scenezoi.standing_idle"
+      "target": "scenezoi.standing_idle",
+      "priority": -1000
     },
     {
       "id": "standing_hand_job",
-      "target": "hzoi.standing_hand_job"
+      "target": "hzoi.standing_hand_job",
+      "priority": 3001
     },
     {
       "id": "standing_kneeling",
-      "target": "hzoi.male_standing_female_kneeling_fellatio"
+      "target": "hzoi.male_standing_female_kneeling_fellatio",
+      "priority": 3002
     },
     {
       "id": "standing_rear",
-      "target": "hzoi.standing_rear"
+      "target": "hzoi.standing_rear",
+      "priority": 3003
     }
   ],
   "participants": {

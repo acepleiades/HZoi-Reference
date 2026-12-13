@@ -51,7 +51,8 @@
     {
       "id": "idle",
       "target": "hzoi.bed_queen_idle",
-      "label": "Return..."
+      "label": "Return...",
+      "priority": -1000
     }
   ],
   "participants": {

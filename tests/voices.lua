@@ -45,4 +45,16 @@ assert(rear.male.excitement[1].priority>rear.female.excitement[1].priority,'Fema
 local finish=renamed.task_completion_voices.male.excitement[1]
 assert(finish.participant=='female'and finish.context=='fellatio'and finish.response=='fellatio_finish'and finish.fade_out==.25)
 assert(not graph.nodes['hzoi.standing_hand_job'].task_completion_voices and not graph.nodes['hzoi.standing_idle'].task_completion_voices)
+for _,size in ipairs({'queen','single'})do
+ local prefix='hzoi.bed_'..size..'_'
+ local lying=graph.nodes[prefix..'lying_rubbing_clitoris']
+ local kissing=graph.nodes[prefix..'kissing_rubbing_clitoris']
+ local spooning=graph.nodes[prefix..'spooning_sex']
+ for _,role in ipairs({'female','male'})do
+  assert(lying.voices[role].context=='breath' and kissing.voices[role].context=='kiss' and spooning.voices[role].context=='sex')
+ end
+ local response=lying.task_completion_voices.female.excitement[1]
+ assert(response.participant=='female' and response.context=='sex' and response.response=='orgasm')
+ assert(not lying.task_completion_voices.male and not kissing.task_completion_voices)
+end
 print('HZoi voice responses passed: ten existing sets, owned completion/partner/finish clips, female speaker in all bindings, reaction priority, unchanged normal clips and unchanged four-context personality UI.')

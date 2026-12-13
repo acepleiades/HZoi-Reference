@@ -12,19 +12,23 @@
     {
       "id": "neutral",
       "label": "Return...",
-      "target": "scenezoi.sofa_idle"
+      "target": "scenezoi.sofa_idle",
+      "priority": -1000
     },
     {
       "id": "handjob",
-      "target": "hzoi.sofa_handjob"
+      "target": "hzoi.sofa_handjob",
+      "priority": 3001
     },
     {
       "id": "fellatio",
-      "target": "hzoi.sofa_fellatio"
+      "target": "hzoi.sofa_fellatio",
+      "priority": 3002
     },
     {
       "id": "rear",
-      "target": "hzoi.sofa_rear"
+      "target": "hzoi.sofa_rear",
+      "priority": 3003
     }
   ],
   "participants": {

@@ -41,8 +41,10 @@ destination scene’s rules. [SceneZOI task provider rules](https://github.com/a
 The [standing handjob scene](../packs/hzoi/scenes/02_standing_hand_job.json)
 lets the male role complete Excitement and caps the female role at 50%.
 [Standing Rear](../packs/hzoi/scenes/04_standing_rear.json) lets both roles
-reach 100%. An idle scene omits the progression rule so accumulated progress
-can decay. Use an explicit rate of zero if you want it held instead.
+reach 100%. The [queen-bed rubbing scene](../packs/hzoi/scenes/oare/queen/lying_rubbing_clitoris.json)
+caps the male role at 33% and lets the female role reach 100%. An idle scene
+omits the progression rule so accumulated progress can decay. Use an explicit
+rate of zero to hold it.
 
 ## Attach effects to the scene
 
@@ -66,6 +68,14 @@ presentation. Putting effects on each scene lets other packs share the
 meter without inheriting HZoi effects. Use a different task ID if a pack
 needs to change what the shared task means.
 [SceneZOI task schema](https://github.com/acepleiades/SceneZOI/blob/main/docs/scene-tasks.md)
+
+## Route a completion to a one-shot
+
+The [standing solo loop](../packs/hzoi/scenes/solo/solo_standing_masturbation.json)
+uses `task_completion_routes` on the female role's Excitement task. Its
+[one-shot scene](../packs/hzoi/scenes/solo/solo_standing_masturbation_climax.json)
+plays for five seconds and uses `destination` to return to the same loop.
+The second variation shares the one-shot track with its own return destination.
 
 ## Use the completion in a gameplay add-on
 

@@ -18,6 +18,11 @@ The native identifier is spelled `Embarassed`. Translate labels in the
 [localization catalog](../packs/hzoi/localization/text.json) and keep native
 identifiers as written.
 
+All five sets use a half-second transition in the Pleasure context. The
+[default female set](../packs/hzoi/expressions/pleasure_face.json) starts its
+Sensual clip at two seconds to skip the prolonged squint at the beginning.
+Use SceneZOI 1.11.0 or newer for this playback behavior.
+
 The Kiss context uses stock facial kissing clips at 4.5 seconds. The
 [standing/kneeling scene](../packs/hzoi/scenes/03_male_standing_female_kneeling_fellatio.json)
 shows how to add a named pose, `scenezoi.open_o`, alongside the Pleasure

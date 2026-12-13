@@ -12,23 +12,38 @@
     {
       "id": "neutral",
       "target": "scenezoi.bed_queen_idle",
-      "label": "Return..."
+      "label": "Return...",
+      "priority": -1000
+    },
+    {
+      "id": "sitting",
+      "target": "hzoi.bed_queen_sitting",
+      "priority": 0
     },
     {
       "id": "handjob",
-      "target": "hzoi.bed_queen_handjob"
+      "target": "hzoi.bed_queen_handjob",
+      "priority": 100
     },
     {
       "id": "fellatio",
-      "target": "hzoi.bed_queen_fellatio"
+      "target": "hzoi.bed_queen_fellatio",
+      "priority": 101
     },
     {
-      "id": "female_mounted_sex_kissing",
-      "target": "hzoi.bed_queen_female_mounted_sex_kissing"
+      "id": "kissing_rubbing_clitoris",
+      "target": "hzoi.bed_queen_kissing_rubbing_clitoris",
+      "priority": 1001
     },
     {
-      "id": "aal_frontal",
-      "target": "hzoi.bed_queen_aal_frontal"
+      "id": "lying_rubbing_clitoris",
+      "target": "hzoi.bed_queen_lying_rubbing_clitoris",
+      "priority": 3000
+    },
+    {
+      "id": "spooning_sex",
+      "target": "hzoi.bed_queen_spooning_sex",
+      "priority": 3001
     }
   ],
   "participants": {

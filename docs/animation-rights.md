@@ -43,9 +43,9 @@ a separate replacement framework, another game or an animation library.
   under GPL-3.0-only, including the identical HZoi copies. Those two entries
   are also listed in `excluded_animations`.
 - **Framework bed body idles:** SceneZOI's female and male neutral bed tracks
-  keep their existing GPL permissions. HZoi references them; they are not among
-  its 34 owned animation tracks. The separate [GPL text](../GPL-3.0-only.txt)
-  is provided for the GPL-licensed motion, not as a license for the whole pack.
+  keep their existing GPL permissions. HZoi references them from the
+  installed framework. The separate [GPL text](../GPL-3.0-only.txt) applies to
+  the GPL-licensed motion.
 - **Anatomy and other assets:** the Ryan Reos mesh and related third-party
   material, proprietary audio, game/engine references and optional AAL library
   keep their respective terms. [Credits](../CREDITS.txt) identify sources and

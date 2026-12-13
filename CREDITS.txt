@@ -3,7 +3,7 @@ HZoi reference snapshot
 Genital mesh attribution: “Free Blender Model - The Vagrant by Ryan Reos”
 Subject to its own license. No repository-wide license is granted.
 
-All 22 animation packages in this reference are newly generated skeleton-reference
+All animation packages in this reference are newly generated skeleton-reference
 poses. The original HZoi animation motion and authoring files are not included.
 The framework's GPL license does not extend to this separate repository.
 

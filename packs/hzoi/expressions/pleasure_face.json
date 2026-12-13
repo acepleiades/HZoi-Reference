@@ -29,12 +29,13 @@
         2.4,
         7.0
       ],
-      "transition": 0.25,
+      "transition": 0.5,
       "options": [
         {
           "animation": "/Game/Characters/Anims/Interaction/Female/Emotion/Facial/ANIM_F_Face_Sensual.ANIM_F_Face_Sensual",
           "weight": 1,
-          "label": "Sensual"
+          "label": "Sensual",
+          "start_offset": 2.0
         },
         {
           "animation": "/Game/Characters/Anims/Interaction/Female/Emotion/Facial/ANIM_F_Face_Enchanting.ANIM_F_Face_Enchanting",

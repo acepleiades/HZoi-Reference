@@ -66,8 +66,9 @@
   "navigation": [
     {
       "id": "idle",
-      "target": "hzoi.bed_queen_idle",
-      "label": "Return..."
+      "target": "hzoi.bed_queen_spread_legs_female",
+      "label": "Return...",
+      "priority": -1000
     }
   ],
   "participants": {

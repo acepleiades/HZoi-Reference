@@ -273,6 +273,246 @@
       "duration_seconds": 10.0,
       "fps": 60,
       "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/FemaleAllFours_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleAllFours_S0_F.FemaleAllFours_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/FemaleAllFours_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleAllFours_S0_M.FemaleAllFours_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/FemaleAllFours_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleAllFours_S0_MA.FemaleAllFours_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/FemaleLyingOnSide_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_F.FemaleLyingOnSide_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/FemaleLyingOnSide_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_M.FemaleLyingOnSide_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/FemaleLyingOnSide_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/FemaleLyingOnSide_S0_MA.FemaleLyingOnSide_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/MountedFemale_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/MountedFemale_S0_F.MountedFemale_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/MountedFemale_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/MountedFemale_S0_M.MountedFemale_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/MountedFemale_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/MountedFemale_S0_MA.MountedFemale_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/ReverseMountedFemale_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_F.ReverseMountedFemale_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/ReverseMountedFemale_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_M.ReverseMountedFemale_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/ReverseMountedFemale_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/ReverseMountedFemale_S0_MA.ReverseMountedFemale_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/Sitting_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sitting_S0_F.Sitting_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/Sitting_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sitting_S0_M.Sitting_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/Sitting_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sitting_S0_MA.Sitting_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/SpreadLegsFemale_S0_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_F.SpreadLegsFemale_S0_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/SpreadLegsFemale_S0_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_M.SpreadLegsFemale_S0_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/SpreadLegsFemale_S0_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpreadLegsFemale_S0_MA.SpreadLegsFemale_S0_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 4.666666666666667,
+      "fps": 60,
+      "number_of_frames": 280
+    },
+    {
+      "asset": "Animations/KissingRubbingClitoris_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_F.KissingRubbingClitoris_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/KissingRubbingClitoris_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_M.KissingRubbingClitoris_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/KissingRubbingClitoris_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/KissingRubbingClitoris_S2_MA.KissingRubbingClitoris_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/LyingRubbingClitoris_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_F.LyingRubbingClitoris_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/LyingRubbingClitoris_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_M.LyingRubbingClitoris_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/LyingRubbingClitoris_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/LyingRubbingClitoris_S2_MA.LyingRubbingClitoris_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/SpooningSex_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpooningSex_S2_F.SpooningSex_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/SpooningSex_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpooningSex_S2_M.SpooningSex_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/SpooningSex_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/SpooningSex_S2_MA.SpooningSex_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/45_StandingMasturbation_S1_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/45_StandingMasturbation_S1_F.45_StandingMasturbation_S1_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/45_StandingMasturbation2_S1_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/45_StandingMasturbation2_S1_F.45_StandingMasturbation2_S1_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/45_StandingMasturbation_Climax_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/45_StandingMasturbation_Climax_F.45_StandingMasturbation_Climax_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 5.0,
+      "fps": 60,
+      "number_of_frames": 300
     }
   ]
 }

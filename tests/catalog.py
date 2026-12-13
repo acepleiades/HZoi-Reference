@@ -12,6 +12,40 @@ from build_catalog import compile_packs, lua
 from pack_sources import load_pack
 
 
+OARE_BED_TRACK_INTERVALS = {
+    'FemaleAllFours_S0': 280,
+    'FemaleLyingOnSide_S0': 280,
+    'Sitting_S0': 280,
+    'MountedFemale_S0': 300,
+    'ReverseMountedFemale_S0': 300,
+    'SpreadLegsFemale_S0': 280,
+    'SpooningSex_S2': 600,
+    'LyingRubbingClitoris_S2': 600,
+    'KissingRubbingClitoris_S2': 600,
+}
+
+SOLO_TRACK_INTERVALS = {
+    '45_StandingMasturbation_S1_F.fbx': 600,
+    '45_StandingMasturbation2_S1_F.fbx': 600,
+    '45_StandingMasturbation_Climax_F.fbx': 300,
+}
+
+
+OARE_BED_MENU = {
+    'sitting': ['idle', 'spread_legs_female', 'female_lying_on_side', 'female_all_fours', 'mounted_female'],
+    'female_all_fours': ['sitting', 'spread_legs_female', 'female_lying_on_side'],
+    'female_lying_on_side': ['sitting', 'female_all_fours', 'spread_legs_female'],
+    'mounted_female': ['sitting', 'reverse_mounted_female', 'female_mounted_sex_kissing'],
+    'reverse_mounted_female': ['mounted_female'],
+    'spread_legs_female': ['sitting', 'female_lying_on_side', 'female_all_fours', 'aal_frontal'],
+    'lying_rubbing_clitoris': ['idle'],
+    'kissing_rubbing_clitoris': ['idle'],
+    'spooning_sex': ['idle'],
+    'female_mounted_sex_kissing': ['mounted_female'],
+    'aal_frontal': ['spread_legs_female'],
+}
+
+
 class CatalogTests(unittest.TestCase):
     def setUp(self):
         self.packs = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT / 'tests/fixtures/legacy-packs').glob('*.json'))]
@@ -110,9 +144,13 @@ class CatalogTests(unittest.TestCase):
     def test_source_inventory_matches_import_plan(self):
         inventory = {x['filename']: x for x in json.loads((ROOT / 'animation-inventory.json').read_text(encoding='utf-8'))}
         imports = json.loads((ROOT / 'imports.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(inventory), 34)
-        self.assertEqual(len(imports), 34)
+        oare_intervals = {f'{stem}_{role}.fbx': frames for stem, frames in OARE_BED_TRACK_INTERVALS.items()
+                          for role in ('F', 'M', 'MA')}
+        converted_intervals = {**oare_intervals, **SOLO_TRACK_INTERVALS}
+        self.assertEqual(len(inventory), 34 + len(converted_intervals))
+        self.assertEqual(len(imports), 34 + len(converted_intervals))
         self.assertEqual({x['source'] for x in imports}, set(inventory))
+        self.assertTrue(set(converted_intervals) <= set(inventory))
         for entry in imports:
             clip = inventory[entry['source']]
             self.assertEqual(clip['fps'], 60)
@@ -121,11 +159,136 @@ class CatalogTests(unittest.TestCase):
             else:
                 self.assertEqual(clip['limb_node_count'], 150)
             take = clip['takes'][0]
-            self.assertEqual(take['start_frame'], 0)
             filename = entry['source']
+            if filename in converted_intervals:
+                self.assertEqual(take['start_frame'], 1, filename)
+                self.assertEqual(take['end_frame'], 1 + converted_intervals[filename], filename)
+                continue
+            self.assertEqual(take['start_frame'], 0, filename)
             expected_frames = 240 if filename == 'HZoi_bed_idle_MA.fbx' or filename.startswith('HZoi_sofa_idle_') else (
                 180 if 'idle' in filename else 600)
             self.assertEqual(take['end_frame'], expected_frames)
+
+    def test_oare_bed_scenes_use_hzoi_tracks(self):
+        scene_stems = {
+            'female_all_fours': 'FemaleAllFours_S0',
+            'female_lying_on_side': 'FemaleLyingOnSide_S0',
+            'sitting': 'Sitting_S0',
+            'mounted_female': 'MountedFemale_S0',
+            'reverse_mounted_female': 'ReverseMountedFemale_S0',
+            'spread_legs_female': 'SpreadLegsFemale_S0',
+            'spooning_sex': 'SpooningSex_S2',
+            'lying_rubbing_clitoris': 'LyingRubbingClitoris_S2',
+            'kissing_rubbing_clitoris': 'KissingRubbingClitoris_S2',
+        }
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        nodes = {node['id']: node for node in pack['nodes']}
+        region = json.loads((ROOT / 'packs/hzoi/profiles/region_attachment.json').read_text(encoding='utf-8'))
+        for size in ('single', 'queen'):
+            prefix = f'hzoi.bed_{size}_'
+            for scene, stem in scene_stems.items():
+                node = nodes[prefix + scene]
+                self.assertEqual(node['furniture']['kind'], f'bed.{size}')
+                self.assertAlmostEqual(node['duration'] * 60, OARE_BED_TRACK_INTERVALS[stem])
+                track = lambda role: f'/HZoi_660649D8/Animations/{stem}_{role}.{stem}_{role}'
+                self.assertEqual(node['tracks'], {'male': track('M'), 'female': track('F')})
+                self.assertEqual(region['node_animations'][node['id']], track('MA'))
+                self.assertTrue(all(entry['target'].startswith(prefix) for entry in node['navigation']))
+
+    def test_bed_menus_group_ratings_then_prioritize_original_hzoi_and_aal_routes(self):
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        nodes = {node['id']: node for node in pack['nodes']}
+        self.assertEqual(len(nodes), 41)
+
+        def routes(scene_id):
+            return [edge['target'] for edge in nodes[scene_id]['navigation']]
+
+        for size in ('single', 'queen'):
+            prefix = f'hzoi.bed_{size}_'
+            with self.subTest(size=size, scene='idle'):
+                self.assertNotIn(prefix + 'spooning_idle', nodes)
+                self.assertEqual(routes(prefix + 'idle'), [
+                    f'scenezoi.bed_{size}_idle', *[prefix + name for name in (
+                        'sitting', 'handjob', 'fellatio', 'kissing_rubbing_clitoris',
+                        'lying_rubbing_clitoris', 'spooning_sex',
+                    )],
+                ])
+                entry, = (edge for edge in pack['extensions'] if edge['hub'] == f'scenezoi.bed_{size}_idle')
+                self.assertEqual((entry['target'], entry['priority']), (prefix + 'idle', -100))
+            for scene, expected in OARE_BED_MENU.items():
+                with self.subTest(size=size, scene=scene):
+                    self.assertEqual(routes(prefix + scene), [prefix + name for name in expected])
+            for parent, child in [('spread_legs_female', 'aal_frontal'), ('mounted_female', 'female_mounted_sex_kissing')]:
+                self.assertEqual([node_id for node_id in nodes if prefix + child in routes(node_id)], [prefix + parent])
+
+    def test_return_first_in_all_production_menus(self):
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        for node in pack['nodes']:
+            with self.subTest(scene=node['id']):
+                if node['kind'] == 'transition' or node.get('starting_hub'):
+                    continue
+                back, *other = node['navigation']
+                self.assertEqual(back['label'], 'Return...')
+                self.assertEqual(back['priority'], -1000)
+                self.assertTrue(all(edge.get('label') != 'Return...' for edge in other))
+                priorities = [edge.get('priority', 0) for edge in other]
+                self.assertTrue(all(back['priority'] < priority for priority in priorities))
+                if node['id'].startswith('hzoi.bed_'):
+                    self.assertEqual(priorities, sorted(set(priorities)))
+
+    def test_solo_standing_variations_share_climax_asset_and_return_to_source(self):
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        nodes = {node['id']: node for node in pack['nodes']}
+        base = 'hzoi.solo_standing_masturbation'
+        loops = (base, base + '_variation')
+        self.assertFalse(any(n.get('starting_hub') for n in nodes.values()))
+        framework = load_pack(FRAMEWORK / 'packs/scenezoi.json')
+        graph = compile_packs([framework, pack])['nodes']
+        stock = graph['scenezoi.solo_idle_female']
+        idle = graph['hzoi.solo_standing_idle']
+        self.assertTrue(stock['starting_hub'])
+        self.assertEqual(stock['tracks'], idle['tracks'])
+        self.assertEqual([edge['target'] for edge in stock['navigation']], [idle['id']])
+        self.assertEqual([edge['target'] for edge in idle['navigation']], [stock['id'], *loops])
+        for name in loops:
+            loop = nodes[name]
+            other, = loop['navigation']
+            self.assertEqual(other['target'], idle['id'])
+            route = loop['task_completion_routes']['female']['excitement']
+            climax = nodes[route]
+            self.assertEqual((climax['kind'], climax['duration'], climax['destination']), ('transition', 5, name))
+            self.assertEqual(climax['navigation'], [])
+            self.assertEqual(loop['tasks']['female']['excitement'], {'rate': 1, 'cap_percent': 100})
+            self.assertEqual(loop['voices']['female']['context'], 'sex')
+            self.assertEqual(loop['task_completion_voices']['female']['excitement'][0]['response'], 'orgasm')
+            self.assertTrue(loop['completion_responses']['female']['excitement']['shake']['during_transition'])
+            for node in (loop, climax):
+                self.assertNotIn('furniture', node)
+                self.assertEqual(set(node['participants']), {'female'})
+                self.assertEqual(set(node['tracks']), {'female'})
+                self.assertEqual(node['actions'], [dict(type='vulval_masturbation', actor='female', target='female', performer='female')])
+                self.assertEqual(node['outfits']['female']['remove_slots'], ['Bottom', 'Full'])
+                self.assertNotIn('gaze', node)
+                self.assertEqual(node['sfx']['contact']['sound_set'], 'hzoi.kutyu')
+        self.assertEqual(nodes[base + '_climax']['tracks'], nodes[base + '_variation_climax']['tracks'])
+
+    def test_scene_and_custom_navigation_names_cover_framework_languages(self):
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        framework = json.loads((FRAMEWORK / 'packs/scenezoi/localization/text.json').read_text(encoding='utf-8'))
+        content = json.loads((ROOT / 'packs/hzoi/localization/text.json').read_text(encoding='utf-8'))
+        self.assertEqual(set(content['translations']), set(framework['translations']))
+        for culture, data in content['translations'].items():
+            for node in pack['nodes']:
+                with self.subTest(culture=culture, scene=node['id']):
+                    label = data['labels'].get('scene.' + node['id'])
+                    self.assertTrue(label)
+                    if culture == 'en-US':
+                        self.assertEqual(label, node['label'])
+                        if node['id'].endswith('_aal_frontal'):
+                            self.assertEqual(label, 'Missionary')
+                    for edge in node['navigation']:
+                        if edge.get('label'):
+                            self.assertTrue(data['labels'].get(f'navigation.{node["id"]}.{edge["id"]}'), edge['id'])
 
     def test_named_roles_are_independent_of_body_labels(self):
         pack = next(p for p in self.packs if p['id'] == 'scenezoi')

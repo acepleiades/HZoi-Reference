@@ -44,7 +44,8 @@
     {
       "id": "idle",
       "label": "Return...",
-      "target": "hzoi.sofa_idle"
+      "target": "hzoi.sofa_idle",
+      "priority": -1000
     }
   ],
   "participants": {
