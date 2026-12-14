@@ -10,6 +10,26 @@ when checking motion, contact and sound.
 
 ## Match the furniture and the roster
 
+HZoi 1.6.1 has 36 paired definitions and five solo definitions. Each role
+specifies a body and `body_age: "Adult"`. Body age is an appearance
+category, distinct from a growth stage. See
+[SceneZOI's role declarations](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#scenes-and-participants)
+for packs that also specify `growth_steps`.
+
+Compare the [standing pair](../packs/hzoi/scenes/01_standing_idle.json) with
+the [solo idle](../packs/hzoi/scenes/solo/solo_standing_idle.json).
+The paired roles include `is_lovable: true`. SceneZOI applies inZOI's
+`IsLovable` test to paired Suggestive and Explicit scenes based on the
+scene rating, regardless of that optional field. A pair that fails the
+check can still use compatible General scenes. Solo sessions have no
+partner check.
+
+When you test navigation, check both the menu and the final scene.
+SceneZOI checks the current roster against the destination and any
+intervening transitions. Session restrictions can also hide a link. For
+example, a General-only session can reach HZoi's standing idle without
+offering its Explicit activities.
+
 Compare the [single-bed hub](../packs/hzoi/scenes/05_single_bed_idle.json) and
 [queen-bed hub](../packs/hzoi/scenes/05_queen_bed_idle.json), then open the
 [queen-bed activity](../packs/hzoi/scenes/08_queen_bed_female_mounted_sex_kissing.json).
@@ -104,6 +124,16 @@ HZoi Gameplay uses it for witness reactions and SceneZOI Pregnancy uses it for
 protection conversations. The voice sets above describe prerecorded audio
 played by the scene.
 [SceneZOI session speech](https://github.com/acepleiades/SceneZOI/blob/main/docs/session-speech.md)
+
+## Check first-person playback
+
+Use your own clips or the player pack for this check. Click the eye above
+the panel, then right-click and drag to inspect the scene from each role.
+Switching the controlled Zoi leaves first person, so click the eye again
+for the other participant. Check the neck and shoulders throughout a loop
+and after changing outfits or scenes. The viewer's glasses, headphones and
+other head accessories should stay out of view and reappear on exit.
+[SceneZOI camera controls](https://github.com/acepleiades/SceneZOI/blob/main/docs/playing.md#first-person-view)
 
 ## Give task completion a visible or audible result
 

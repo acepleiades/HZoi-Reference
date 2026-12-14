@@ -1,6 +1,6 @@
 # HZoi animation inventory
 
-The reference includes 64 rest-pose AnimSequences at the HZoi 1.6.0 animation
+The reference includes 64 rest-pose AnimSequences at the HZoi 1.6.1 animation
 paths. They match the player pack's skeletons, frame rates and durations.
 Unreal holds the skeleton's reference pose throughout each clip. The native
 validation report verifies zero bone tracks, curves and notifies for each clip.

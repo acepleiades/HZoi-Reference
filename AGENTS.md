@@ -31,5 +31,5 @@ Preserve working changes. Commit, push, publish or install only when asked.
 
 Preserve the separate original-motion license and rights inventory. They refer
 to the original player pack, not the reference rest poses. Keep the standing
-body idle GPL exclusions and other prior/third-party rights separate; copying
+and sofa body idle GPL exclusions and other prior/third-party rights separate. Copying
 GPL-3.0-only.txt here does not grant a repository-wide license.

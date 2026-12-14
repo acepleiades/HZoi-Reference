@@ -2,11 +2,10 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-This authoring snapshot includes the current **HZoi 1.6.0** definitions
-and the follow-up Adult body eligibility changes from HZoi commit
-`b3dda2b`. Use **SceneZOI 1.11.0 or newer** for the updated expressions.
-Scene roles require an Adult body, and SceneZOI checks inZOI's `IsLovable`
-condition for paired Suggestive and Explicit scenes.
+**[HZoi Reference 1.6.1](https://github.com/acepleiades/HZoi-Reference/releases/tag/v1.6.1)**
+is a source snapshot for pack authors. Its scene definitions match the
+HZoi 1.6.1 player pack. Use **[SceneZOI 1.11.3 or newer](https://github.com/acepleiades/SceneZOI/releases/latest)**
+to validate and load the role declarations in this snapshot.
 
 Explore all 41 scene definitions across the standing, solo, single-bed,
 queen-bed and sofa branches. The repository supplies 64 rest-pose
@@ -24,6 +23,8 @@ For authoring help and collaboration, join the
 - Open the [pack manifest](packs/hzoi.json) and [scene files](packs/hzoi/scenes/).
   Each scene has its own file. The manifest adds paths from SceneZOI’s
   standing, female solo, single-bed, queen-bed and sofa hubs.
+- Compare [participant and navigation rules](docs/authoring-walkthrough.md#match-the-furniture-and-the-roster)
+  to see why a General idle can open even when some destinations are unavailable.
 - Follow the [female solo hub](packs/hzoi/scenes/solo/solo_standing_idle.json)
   and [a solo loop](packs/hzoi/scenes/solo/solo_standing_masturbation.json)
   to see how task completion plays a one-shot and returns to the chosen loop.
@@ -66,8 +67,8 @@ examples and their asset paths.
 You can read the JSON directly. Follow the
 [setup and checks](docs/reference-assets.md) to build or open the assets in
 ModKit. Use a separate project environment because the reference uses the
-same native ID as the player pack. The WAV files keep the original formats
-and durations. The importer builds fresh SoundWaves from those silent files.
+same native ID as the player pack. The silent WAVs retain the original
+formats and durations. The importer builds fresh SoundWaves from them.
 The animation placeholders keep the original paths, skeletons, frame rates,
 and durations, but hold the skeleton's reference pose throughout. They let
 you inspect declarations and test asset loading; use your own animations or

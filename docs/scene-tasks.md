@@ -76,6 +76,11 @@ uses `task_completion_routes` on the female role's Excitement task. Its
 [one-shot scene](../packs/hzoi/scenes/solo/solo_standing_masturbation_climax.json)
 plays for five seconds and uses `destination` to return to the same loop.
 The second variation shares the one-shot track with its own return destination.
+Both loops build one point per game second by default. Their
+`during_transition: true` setting lets the leg shake continue into the
+one-shot while task progress and decay are paused.
+Compare the [second loop](../packs/hzoi/scenes/solo/solo_standing_masturbation_variation.json)
+with [its return route](../packs/hzoi/scenes/solo/solo_standing_masturbation_variation_climax.json).
 
 ## Use the completion in a gameplay add-on
 

@@ -6,8 +6,10 @@ assets with [SceneZOI's authoring tools](https://github.com/acepleiades/SceneZOI
 
 ## Build and test the example
 
-Clone [SceneZOI](https://github.com/acepleiades/SceneZOI) next to this checkout,
-or provide its path with `--framework`. On Windows, run from HZoi Reference:
+Clone [SceneZOI](https://github.com/acepleiades/SceneZOI) **1.11.3 or newer**
+next to this checkout, or provide its path with `--framework`. Earlier
+validators reject the paired roles' `is_lovable` field. On Windows, run
+from HZoi Reference.
 
 ```powershell
 python tools/check_reference.py
@@ -17,13 +19,14 @@ python tools/build.py --framework "C:/dev/SceneZOI"
 The first command checks the included rest-pose animation packages against
 their native validation report and verifies every audio sample is silent.
 The build stages the pack JSON under the ModKit overlay by default.
-Use `--project` to choose a separate working project. Neither command needs
-native imports.
+For a separate build, point `--project` at a copy of the overlay that
+includes its `Meta` folder. An empty directory lacks the version metadata
+needed to create a fresh patch. Neither command needs native imports.
 
 ### Run the reference checks
 
-Use a current SceneZOI checkout with `sofa.pair` furniture support,
-task completion routes and the expression playback changes from SceneZOI 1.11.0.
+Use the same SceneZOI checkout for the build and the tests. Replace both
+example paths with your own.
 
 ```powershell
 python tools/test.py --framework "C:/dev/SceneZOI" --modkit-root "C:/Path/To/inZOIModKit"
@@ -44,6 +47,10 @@ such as `C:/dev/HZoi-Reference`. Git for Windows also supports
 
 Use a separate ModKit-registered project for this example. The native package ID
 is `HZoi_660649D8`, the same ID used by the player and production projects.
+The [editor descriptor](../modkit/HZoi_660649D8/HZoi_660649D8.uplugin)
+still reads `1.6.0`. The reference release tag is `v1.6.1` and the scene
+definitions match that player release. Do not install the reference over
+the player pack.
 The overlay includes 64 rest-pose animation placeholders and 9 supporting
 native assets. See the [animation inventory](animations.md) for their timing.
 
