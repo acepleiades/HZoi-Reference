@@ -10,7 +10,7 @@ when checking motion, contact and sound.
 
 ## Match the furniture and the roster
 
-HZoi 1.6.1 has 36 paired definitions and five solo definitions. Each role
+HZoi 1.7.1 has 42 paired definitions and five solo definitions. Each role
 specifies a body and `body_age: "Adult"`. Body age is an appearance
 category, distinct from a growth stage. See
 [SceneZOI's role declarations](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#scenes-and-participants)
@@ -44,6 +44,32 @@ Separate single and queen nodes make their navigation explicit and let them
 reuse the same tracks where the motion works on both. Test contact and
 clearance in game on the actual furniture.
 [Furniture profiles](https://github.com/acepleiades/SceneZOI/blob/main/docs/furniture.md)
+
+## Share tracks across two bed sizes
+
+Follow **HZoi Bed Idle → Sitting Apart → Female All Fours** on a
+[single bed](../packs/hzoi/scenes/oare/single/female_all_fours.json) or a
+[queen bed](../packs/hzoi/scenes/oare/queen/female_all_fours.json).
+Each idle offers the same three activities to an eligible pair. Open the
+two files in any row and compare `furniture.kind`, `tracks` and the target
+of **Return...**.
+
+| Variation | Single bed | Queen bed | Menu priority | Peak phase |
+| --- | --- | --- | --- | --- |
+| Rear Sex | [Scene](../packs/hzoi/scenes/oare/single/rear_sex.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex.json) | 3000 | 29/60 |
+| Lowered Torso | [Scene](../packs/hzoi/scenes/oare/single/rear_sex_lowered_torso.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex_lowered_torso.json) | 3001 | 28/60 |
+| Pulling Arms | [Scene](../packs/hzoi/scenes/oare/single/rear_sex_pulling_arms.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex_pulling_arms.json) | 3002 | 27/60 |
+
+Both files in a row use the same two body tracks. The
+[attachment profile](../packs/hzoi/profiles/region_attachment.json) maps
+both scene IDs to the same third track. Each **Return...** link leads to
+Female All Fours on the selected bed. This gives six scenes from nine
+tracks while keeping the two navigation paths separate.
+
+HZoi includes these tracks, so the scenes omit `hide_if_tracks_missing`.
+To check that your pack works without an optional library, start with
+SceneZOI and HZoi alone. All three variations should be available on both
+bed sizes in a session that allows Explicit scenes for the pair.
 
 ## Describe a sofa scene accurately
 
@@ -83,9 +109,9 @@ player-pack scenes, not visible motion in the placeholders.
 
 ## Offer an optional animation library
 
-The [queen-bed AAL scene](../packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
+Only [Missionary on a queen bed](../packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
 and its [single-bed counterpart](../packs/hzoi/scenes/09_single_bed_aal_frontal.json)
-reference external body tracks. The
+reference body tracks from Ace Animations Library (AAL). The
 [coverage attachment profile](../packs/hzoi/profiles/region_attachment.json)
 maps the corresponding attachment track. With `hide_if_tracks_missing` enabled,
 SceneZOI shows each scene and its menu link only when all required tracks load

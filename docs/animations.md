@@ -1,6 +1,6 @@
 # HZoi animation inventory
 
-The reference includes 64 rest-pose AnimSequences at the HZoi 1.6.1 animation
+The reference includes 73 rest-pose AnimSequences at the HZoi 1.7.1 animation
 paths. They match the player pack's skeletons, frame rates and durations.
 Unreal holds the skeleton's reference pose throughout each clip. The native
 validation report verifies zero bone tracks, curves and notifies for each clip.
@@ -26,14 +26,19 @@ shows the paths and timing retained for those examples.
 
 ## Converted bed tracks
 
-The single-bed and queen-bed branches share 27 converted tracks across
-these nine sets. Each frame count measures intervals at 60 fps.
+The single-bed and queen-bed branches share 36 converted tracks across
+these twelve sets. Each frame count measures intervals at 60 fps.
 
 | Source stems | Tracks per stem | Duration at 60 fps |
 | --- | --- | --- |
 | `FemaleAllFours_S0`, `FemaleLyingOnSide_S0`, `Sitting_S0`, `SpreadLegsFemale_S0` | F, M, MA | 280 frames (4⅔ s) |
 | `MountedFemale_S0`, `ReverseMountedFemale_S0` | F, M, MA | 300 frames (5 s) |
 | `KissingRubbingClitoris_S2`, `LyingRubbingClitoris_S2`, `SpooningSex_S2` | F, M, MA | 600 frames (10 s) |
+| `Sx_Doggystyle_S2`, `Sx_DoggystyleLoweredTorso_S2`, `RearSexHoldingArms1_S2` | F, M, MA | 600 frames (10 s) |
+
+The final row supplies the [three variations under Female All Fours](authoring-walkthrough.md#share-tracks-across-two-bed-sizes).
+The player pack includes all nine tracks. This checkout supplies a rest-pose
+placeholder at each of those paths.
 
 ## Standing solo tracks
 

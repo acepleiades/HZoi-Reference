@@ -83,6 +83,21 @@
       "id": "female_lying_on_side",
       "target": "hzoi.bed_queen_female_lying_on_side",
       "priority": 1
+    },
+    {
+      "id": "rear_sex",
+      "target": "hzoi.bed_queen_rear_sex",
+      "priority": 3000
+    },
+    {
+      "id": "rear_sex_lowered_torso",
+      "target": "hzoi.bed_queen_rear_sex_lowered_torso",
+      "priority": 3001
+    },
+    {
+      "id": "rear_sex_pulling_arms",
+      "target": "hzoi.bed_queen_rear_sex_pulling_arms",
+      "priority": 3002
     }
   ],
   "actions": [

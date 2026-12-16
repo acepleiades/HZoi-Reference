@@ -22,6 +22,9 @@ OARE_BED_TRACK_INTERVALS = {
     'SpooningSex_S2': 600,
     'LyingRubbingClitoris_S2': 600,
     'KissingRubbingClitoris_S2': 600,
+    'Sx_Doggystyle_S2': 600,
+    'Sx_DoggystyleLoweredTorso_S2': 600,
+    'RearSexHoldingArms1_S2': 600,
 }
 
 SOLO_TRACK_INTERVALS = {
@@ -33,7 +36,13 @@ SOLO_TRACK_INTERVALS = {
 
 OARE_BED_MENU = {
     'sitting': ['idle', 'spread_legs_female', 'female_lying_on_side', 'female_all_fours', 'mounted_female'],
-    'female_all_fours': ['sitting', 'spread_legs_female', 'female_lying_on_side'],
+    'female_all_fours': [
+        'sitting', 'spread_legs_female', 'female_lying_on_side',
+        'rear_sex', 'rear_sex_lowered_torso', 'rear_sex_pulling_arms',
+    ],
+    'rear_sex': ['female_all_fours'],
+    'rear_sex_lowered_torso': ['female_all_fours'],
+    'rear_sex_pulling_arms': ['female_all_fours'],
     'female_lying_on_side': ['sitting', 'female_all_fours', 'spread_legs_female'],
     'mounted_female': ['sitting', 'reverse_mounted_female', 'female_mounted_sex_kissing'],
     'reverse_mounted_female': ['mounted_female'],
@@ -180,6 +189,9 @@ class CatalogTests(unittest.TestCase):
             'spooning_sex': 'SpooningSex_S2',
             'lying_rubbing_clitoris': 'LyingRubbingClitoris_S2',
             'kissing_rubbing_clitoris': 'KissingRubbingClitoris_S2',
+            'rear_sex': 'Sx_Doggystyle_S2',
+            'rear_sex_lowered_torso': 'Sx_DoggystyleLoweredTorso_S2',
+            'rear_sex_pulling_arms': 'RearSexHoldingArms1_S2',
         }
         pack = load_pack(ROOT / 'packs/hzoi.json')
         nodes = {node['id']: node for node in pack['nodes']}
@@ -189,6 +201,7 @@ class CatalogTests(unittest.TestCase):
             for scene, stem in scene_stems.items():
                 node = nodes[prefix + scene]
                 self.assertEqual(node['furniture']['kind'], f'bed.{size}')
+                self.assertFalse(node.get('hide_if_tracks_missing', False))
                 self.assertAlmostEqual(node['duration'] * 60, OARE_BED_TRACK_INTERVALS[stem])
                 track = lambda role: f'/HZoi_660649D8/Animations/{stem}_{role}.{stem}_{role}'
                 self.assertEqual(node['tracks'], {'male': track('M'), 'female': track('F')})
@@ -198,7 +211,7 @@ class CatalogTests(unittest.TestCase):
     def test_bed_menus_group_ratings_then_prioritize_original_hzoi_and_aal_routes(self):
         pack = load_pack(ROOT / 'packs/hzoi.json')
         nodes = {node['id']: node for node in pack['nodes']}
-        self.assertEqual(len(nodes), 41)
+        self.assertEqual(len(nodes), 47)
 
         def routes(scene_id):
             return [edge['target'] for edge in nodes[scene_id]['navigation']]

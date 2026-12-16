@@ -364,6 +364,60 @@
       "source_sha256": "f8413cfebf45a13d0226ec6e3b5575c00109b66e402c93d7d4970cd51a325640",
       "asset": "/HZoi_660649D8/Animations/45_StandingMasturbation_Climax_F.45_StandingMasturbation_Climax_F",
       "editor_asset_sha256": "3e0761ac3dc5327faef3ff72e01db7d28fead71d3c4473de68462b5884d36209"
+    },
+    {
+      "source": "RearSexHoldingArms1_S2_F.fbx",
+      "source_sha256": "a5d18688fcebc85ff74ecfeec63a0a4ee13d6b2fc094ab87de7b84044745f45b",
+      "asset": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_F.RearSexHoldingArms1_S2_F",
+      "editor_asset_sha256": "2338a14963480681022c9031f1465139215bc462091b7336d976c6941883ac24"
+    },
+    {
+      "source": "RearSexHoldingArms1_S2_M.fbx",
+      "source_sha256": "834686407927193bd7b9aa62d49f867e8c175edf77bb2e8bddd1c8c3aa202b7f",
+      "asset": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_M.RearSexHoldingArms1_S2_M",
+      "editor_asset_sha256": "7eab5aebf0107c26a170b723cb5eedbad98aa1f59dec7a7f499051de046eca81"
+    },
+    {
+      "source": "RearSexHoldingArms1_S2_MA.fbx",
+      "source_sha256": "9153acda1b42754333e08235edecb74aa7711818efb56e59f6fd9f2b7b677e52",
+      "asset": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA",
+      "editor_asset_sha256": "82b18a3dd86f72bba47615e968e5815b3f67766418bc80c7dc4ed61056e807b2"
+    },
+    {
+      "source": "Sx_Doggystyle_S2_F.fbx",
+      "source_sha256": "fa8a80465fa944c86a0ddbb752fa812a0161a357c77b8fbb0e8b40709f9a5d20",
+      "asset": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_F.Sx_Doggystyle_S2_F",
+      "editor_asset_sha256": "f5ef7fe137c2072d2f8b3b6d641d391831358cbe92196078d18f0c6ad65c0fb9"
+    },
+    {
+      "source": "Sx_Doggystyle_S2_M.fbx",
+      "source_sha256": "2626d9ad660ccc13a8016ac6d6a02a13725a5e23ff94f13f586805c5778796ab",
+      "asset": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_M.Sx_Doggystyle_S2_M",
+      "editor_asset_sha256": "dd139d3ae5151a2fc0c3c2d7a6927e74c25f1a4ee7d7e643a54ed71ce41fd975"
+    },
+    {
+      "source": "Sx_Doggystyle_S2_MA.fbx",
+      "source_sha256": "fbdff07a6400bc13e9929c48aa1b04030a3633a0f86efb3011c42e5f508e6e64",
+      "asset": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_MA.Sx_Doggystyle_S2_MA",
+      "editor_asset_sha256": "e01ebedd9c4bb4276ed290720fc38b6fac7fe0d57142db76dde7325b464e85f7"
+    },
+    {
+      "source": "Sx_DoggystyleLoweredTorso_S2_F.fbx",
+      "source_sha256": "a08f8b481f01aa49b6e295a351ca9ec1c4506ac04e3165b39835ae98188bf987",
+      "asset": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_F.Sx_DoggystyleLoweredTorso_S2_F",
+      "editor_asset_sha256": "4a6ab41533bc33f4c61f9308f6ccddcb6140cac8fc81354dcac5f5b84604554f"
+    },
+    {
+      "source": "Sx_DoggystyleLoweredTorso_S2_M.fbx",
+      "source_sha256": "6234ba4ee3c67386c4b9d02eb4ada0b960712e09632d6a79114ae33fac5fbcef",
+      "asset": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_M.Sx_DoggystyleLoweredTorso_S2_M",
+      "editor_asset_sha256": "aa4a54f4037b68da10a9024047d041097771bec9953c59188f7882549d05ef06"
+    },
+    {
+      "source": "Sx_DoggystyleLoweredTorso_S2_MA.fbx",
+      "source_sha256": "5884bf4d63fb91391599df1333e4b468eadaa70fe32a15822ab96b2a329c38d4",
+      "asset": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_MA.Sx_DoggystyleLoweredTorso_S2_MA",
+      "editor_asset_sha256": "8cc7e4184ce6d663da60943dcfea0d25302e7fc88f4893e334ae42ec9b7f4242"
     }
   ],
   "excluded_animations": [
@@ -407,7 +461,7 @@
   "other_exclusions": [
     {
       "id": "framework_code_and_neutral_idles",
-      "description": "SceneZOI framework/SDK code and all six neutral body idles keep their applicable GPL grants. Bed body idles are referenced, not included among HZoi's 34 owned tracks. Standing and sofa body idle copies are separately identified in excluded_animations. GPL-3.0-only.txt is the separate GPL text, not the license for the rest of HZoi.",
+      "description": "SceneZOI framework/SDK code and all six neutral body idles keep their applicable GPL grants. SceneZOI supplies the neutral bed body idles referenced by HZoi. Standing and sofa body idle copies are separately identified in excluded_animations. GPL-3.0-only.txt is the separate GPL text, not the license for the rest of HZoi.",
       "assets": [
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_F.SceneZOI_Standing_idle_F",
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_M.SceneZOI_Standing_idle_M",

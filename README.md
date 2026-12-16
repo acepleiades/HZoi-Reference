@@ -2,13 +2,13 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-**[HZoi Reference 1.6.1](https://github.com/acepleiades/HZoi-Reference/releases/tag/v1.6.1)**
-is a source snapshot for pack authors. Its scene definitions match the
-HZoi 1.6.1 player pack. Use **[SceneZOI 1.11.3 or newer](https://github.com/acepleiades/SceneZOI/releases/latest)**
+**HZoi Reference 1.7.1** is a source snapshot for pack authors. Its scene
+definitions match the HZoi 1.7.1 player pack.
+Use **[SceneZOI 1.11.3 or newer](https://github.com/acepleiades/SceneZOI/releases/latest)**
 to validate and load the role declarations in this snapshot.
 
-Explore all 41 scene definitions across the standing, solo, single-bed,
-queen-bed and sofa branches. The repository supplies 64 rest-pose
+Explore all 47 scene definitions across the standing, solo, single-bed,
+queen-bed and sofa branches. The repository supplies 73 rest-pose
 AnimSequences, 9 supporting ModKit assets and silent replacements
 for all 702 audio sources.
 
@@ -28,10 +28,12 @@ For authoring help and collaboration, join the
 - Follow the [female solo hub](packs/hzoi/scenes/solo/solo_standing_idle.json)
   and [a solo loop](packs/hzoi/scenes/solo/solo_standing_masturbation.json)
   to see how task completion plays a one-shot and returns to the chosen loop.
-- Use the [queen-bed hub](packs/hzoi/scenes/05_queen_bed_idle.json) for furniture
-  and the [optional queen-bed scene](packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
-  for conditional animation tracks. That scene references Ace Animations
-  Library (AAL), a separate library distributed independently.
+- Follow **HZoi Bed Idle → Sitting Apart → Female All Fours** to see how
+  [three rear sex variations](docs/authoring-walkthrough.md#share-tracks-across-two-bed-sizes)
+  share nine tracks across both bed sizes. HZoi includes all three variations.
+- Compare [Missionary](packs/hzoi/scenes/09_queen_bed_aal_frontal.json) for
+  an example of conditional navigation. Only the two Missionary scenes
+  require the separately installed Ace Animations Library (AAL).
 - Compare the [sofa idle](packs/hzoi/scenes/10_sofa_idle.json) and
   [sofa activity](packs/hzoi/scenes/13_sofa_rear.json) for a 44 cm authored
   support plane, role-specific gaze, and two participants performing the same action.

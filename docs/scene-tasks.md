@@ -63,6 +63,12 @@ effects using the same task.
   shake lasts three seconds. Her completion can shake her legs without
   restarting the shared motion.
 
+The [three rear sex variations on beds](authoring-walkthrough.md#share-tracks-across-two-bed-sizes)
+use the same completion responses. Each ten-second loop has ten one-second
+cycles. Measure `peak_phase` from the first sample of a cycle. The peaks
+occur 29, 28 and 27 frames into the respective cycles at 60 fps. Each
+variation keeps its timing on both bed sizes.
+
 The task resets and publishes its completion event independently of the
 presentation. Putting effects on each scene lets other packs share the
 meter without inheriting HZoi effects. Use a different task ID if a pack

@@ -13,7 +13,7 @@ from HZoi Reference.
 
 ```powershell
 python tools/check_reference.py
-python tools/build.py --framework "C:/dev/SceneZOI"
+python tools/build.py --framework "../SceneZOI"
 ```
 
 The first command checks the included rest-pose animation packages against
@@ -29,7 +29,7 @@ Use the same SceneZOI checkout for the build and the tests. Replace both
 example paths with your own.
 
 ```powershell
-python tools/test.py --framework "C:/dev/SceneZOI" --modkit-root "C:/Path/To/inZOIModKit"
+python tools/test.py --framework "../SceneZOI" --modkit-root "../inZOIModKit"
 ```
 
 This runs the silence checks, framework regressions, and reference catalog,
@@ -39,20 +39,27 @@ game; this reference has no original motion or recordings. Check optional
 tracks with and without their separate library installed. The older
 full-session fixture is in `tests/legacy/` for historical comparison.
 
-If Git on Windows reports a filename is too long, clone into a shorter path,
-such as `C:/dev/HZoi-Reference`. Git for Windows also supports
+If Git on Windows reports a filename is too long, clone into a shorter path.
+Git for Windows also supports
 `git -c core.longpaths=true clone <URL>`.
 
 ## Native audio import
 
 Use a separate ModKit-registered project for this example. The native package ID
 is `HZoi_660649D8`, the same ID used by the player and production projects.
-The [editor descriptor](../modkit/HZoi_660649D8/HZoi_660649D8.uplugin)
-still reads `1.6.0`. The reference release tag is `v1.6.1` and the scene
-definitions match that player release. Do not install the reference over
-the player pack.
-The overlay includes 64 rest-pose animation placeholders and 9 supporting
-native assets. See the [animation inventory](animations.md) for their timing.
+Do not install the reference over the player pack.
+
+The [ModKit overlay](../modkit/HZoi_660649D8/) includes 73 rest-pose animation
+placeholders and 9 supporting native assets. Importing the 702 silent WAVs
+brings the working project to the 784 assets listed in the
+[asset inventory](../asset-inventory.json).
+See the [animation inventory](animations.md) for clip timing.
+
+The command examples below assume a separate ModKit installation in
+`../inZOIModKit` and an existing `../Reports` directory. Adjust both paths
+for your project. To regenerate the animation placeholders as well, run
+the [animation step](#regenerate-the-animation-placeholders) before importing
+audio. The generator requires a project without a `Content/Audio` directory.
 
 1. Copy the overlay's `Content` and `SourceAssets` into the separate working
    project. Preserve the asset paths so the supplied JSON can find them.
@@ -63,10 +70,10 @@ native assets. See the [animation inventory](animations.md) for their timing.
    the SoundWave paths using PCM audio and maximum sample-rate quality.
 
 ```powershell
-$modkitRoot = "C:/Path/To/inZOIModKit"
+$modkitRoot = (Resolve-Path "../inZOIModKit").Path
 $referenceRoot = (Get-Location).Path
-$env:SCENEZOI_MOD_PROJECT = "C:/Path/To/Separate/Mods/HZoi_660649D8"
-$env:SCENEZOI_AUDIO_REPORT = "C:/Path/To/Reports/silent-audio.json"
+$env:SCENEZOI_MOD_PROJECT = "$modkitRoot/inZOIModKit/Mods/HZoi_660649D8"
+$env:SCENEZOI_AUDIO_REPORT = Join-Path (Resolve-Path "../Reports").Path "silent-audio.json"
 
 & "$modkitRoot/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" `
   "$modkitRoot/inZOIModKit/inZOIModKit.uproject" `
@@ -93,10 +100,10 @@ no `Content/Animations` folder in that working project. Do not point this
 command at the production HZoi project or the installed player pack.
 
 ```powershell
-$modkitRoot = "C:/Path/To/inZOIModKit"
+$modkitRoot = (Resolve-Path "../inZOIModKit").Path
 $referenceRoot = (Get-Location).Path
-$env:HZOI_REFERENCE_PROJECT = "C:/Path/To/Separate/Mods/HZoi_660649D8"
-$env:HZOI_REFERENCE_ANIMATION_REPORT = "C:/Path/To/Reports/animation-placeholder-validation.json"
+$env:HZOI_REFERENCE_PROJECT = "$modkitRoot/inZOIModKit/Mods/HZoi_660649D8"
+$env:HZOI_REFERENCE_ANIMATION_REPORT = Join-Path (Resolve-Path "../Reports").Path "animation-placeholder-validation.json"
 
 & "$modkitRoot/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" `
   "$modkitRoot/inZOIModKit/inZOIModKit.uproject" `

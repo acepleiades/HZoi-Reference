@@ -769,6 +769,114 @@
       "curve_count": 0,
       "notify_count": 0,
       "sha256": "d542aa405354220add706a93618c754bac3efd3297597dbe1b970fd5180b5465"
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_F.RearSexHoldingArms1_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "8125f9790583cd305928813acf8c928f16173e9e821d96284cfdbc095f3ed8df"
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_M.RearSexHoldingArms1_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "607df8a1360fff01425c4f4e5b5916c0654484b4bdd7968034450c1bc5593ad5"
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "7173b374d40d801d65bd173d76e3233a94c263ad70753e6fd4ccbd763ff997cf"
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_F.Sx_Doggystyle_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "ac1f8018038afe7a4560aad38ed680b3f27e813b3102baa7b6dd31a0a59e0e97"
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_M.Sx_Doggystyle_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "345c6dd570364723bb170b6d7857435dc7b881aad4605cdcd27fe8d39ad6738a"
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_MA.Sx_Doggystyle_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "7f9562a5f0d889993ad54dfa6ababc25fa76a3cdb67e62f417049ab082a6cd09"
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_F.Sx_DoggystyleLoweredTorso_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "54577dab2c20bce9c689466b64779f6091ea832632dde376cba6a1903db3bb77"
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_M.Sx_DoggystyleLoweredTorso_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "6840b102b35800c46d67f2f0c6dc18ff351f35e1f3f94f4f4c81c6ec7df869e3"
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_MA.Sx_DoggystyleLoweredTorso_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "e837e386f76e904bdc7c1415f0ab7c53bf2cc3612a1a939263bfc6899a11481e"
     }
   ]
 }

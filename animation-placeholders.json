@@ -513,6 +513,78 @@
       "duration_seconds": 5.0,
       "fps": 60,
       "number_of_frames": 300
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_F.RearSexHoldingArms1_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_M.RearSexHoldingArms1_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/RearSexHoldingArms1_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_F.Sx_Doggystyle_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_M.Sx_Doggystyle_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_Doggystyle_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_MA.Sx_Doggystyle_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_F.Sx_DoggystyleLoweredTorso_S2_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_M.Sx_DoggystyleLoweredTorso_S2_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
+    },
+    {
+      "asset": "Animations/Sx_DoggystyleLoweredTorso_S2_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_MA.Sx_DoggystyleLoweredTorso_S2_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600
     }
   ]
 }

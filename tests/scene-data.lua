@@ -126,7 +126,46 @@ for id,scene in pairs(graph.nodes)do
  if path then lengths[path]=scene.duration end
 end
 UE={UObject={Load=function(path)return {GetPlayLength=function()return lengths[path]or 10 end}end}}
-local catalog=Catalog.refresh()
+-- All three rear poses ship with HZoi. Only Missionary needs AAL.
+local load_asset=UE.UObject.Load
+local aal_mount='/Game/AAL/Animations/'
+UE.UObject.Load=function(path)
+ if path:sub(1,#aal_mount)~=aal_mount then return load_asset(path) end
+end
+local without_aal=Catalog.refresh(true)
+UE.UObject.Load=load_asset
+local catalog=Catalog.refresh(true)
+local mount='/HZoi_660649D8/Animations/'
+local rear_poses={
+ {key='rear_sex',stem='Sx_Doggystyle_S2',hold='holding_hip'},
+ {key='rear_sex_lowered_torso',stem='Sx_DoggystyleLoweredTorso_S2',hold='holding_hip'},
+ {key='rear_sex_pulling_arms',stem='RearSexHoldingArms1_S2',hold='holding_wrist'},
+}
+for _,size in ipairs({'single','queen'})do
+ local prefix='hzoi.bed_'..size..'_'
+ local hub=prefix..'female_all_fours'
+ assert(#without_aal.nodes[hub].navigation==6 and not without_aal.nodes[prefix..'aal_frontal'])
+ assert(#catalog.nodes[hub].navigation==6)
+ for index,pose in ipairs(rear_poses)do
+  local id=prefix..pose.key
+  local node=assert(catalog.nodes[id])
+  assert(without_aal.nodes[id] and not node.hide_if_tracks_missing)
+  assert(node.content_rating=='EXPLICIT' and node.furniture.kind=='bed.'..size)
+  assert(catalog.nodes[hub].navigation[index+3].target==id)
+  assert(#node.navigation==1 and node.navigation[1].target==hub)
+  local function track(role)
+   local name=pose.stem..'_'..role
+   return mount..name..'.'..name
+  end
+  assert(node.tracks.male==track('M') and node.tracks.female==track('F'))
+  assert(profiles.rules['hzoi.region_attachment'].node_animations[id]==track('MA'))
+  assert(not node.gaze.female and node.gaze.male.participant=='female' and node.gaze.male.bones[1]=='pelvis')
+  assert(node.actions[1].type=='vaginal_sex' and node.actions[2].type==pose.hold)
+  for _,field in ipairs({'tasks','voices','sfx','expressions','outfits','task_completion_voices','task_completion_sounds','completion_responses'})do
+   assert(V.equal(node[field],catalog.nodes['hzoi.standing_rear'][field]),id..' '..field)
+  end
+ end
+end
 local solo_root='scenezoi.solo_idle_female'
 local solo_idle='hzoi.solo_standing_idle'
 local options={'hzoi.solo_standing_masturbation','hzoi.solo_standing_masturbation_variation'}
