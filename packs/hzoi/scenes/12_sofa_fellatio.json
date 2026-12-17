@@ -244,6 +244,18 @@
       "actor": "female",
       "target": "male",
       "performer": "female"
+    },
+    {
+      "type": "holding_head",
+      "actor": "male",
+      "target": "female",
+      "performer": "male"
+    },
+    {
+      "type": "holding_testicles",
+      "actor": "female",
+      "target": "male",
+      "performer": "female"
     }
   ],
   "furniture": {

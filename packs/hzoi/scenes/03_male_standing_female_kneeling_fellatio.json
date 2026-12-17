@@ -247,10 +247,10 @@
       "performer": "female"
     },
     {
-      "type": "holding_penis_at_base",
-      "actor": "female",
+      "type": "holding_thigh",
+      "actor": "male",
       "target": "male",
-      "performer": "female"
+      "performer": "male"
     }
   ]
 }

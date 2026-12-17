@@ -17,6 +17,7 @@ for _,size in ipairs({'queen','single'})do
  assert(not graph.nodes[prefix..'spooning_idle'])
  assert(#stock.navigation==1 and stock.navigation[1].target==hub.id and stock.navigation[1].priority==-100 and #hub.navigation==7)
  assert(not hub.starting_hub and V.equal(stock.tracks,hub.tracks))
+ assert(V.equal(stock.actions,hub.actions))
  assert(hub.navigation[1].target==stock.id and hub.navigation[1].priority==-1000)
  for i,name in ipairs({'sitting','handjob','fellatio','kissing_rubbing_clitoris','lying_rubbing_clitoris','spooning_sex'})do
   local entry=hub.navigation[i+1]
@@ -73,7 +74,7 @@ for _,size in ipairs({'queen','single'})do
  assert(external.participant_tags.male[1]=='kneeling' and external.participant_tags.female[1]=='lying_on_back')
  assert(external.gaze.male.participant=='female' and external.gaze.female.participant=='male')
  local hold=external.actions[2]
- assert(hold.type=='holding_body' and hold.actor=='male' and hold.target=='female' and hold.performer=='male')
+ assert(hold.type=='holding_belly' and hold.actor=='male' and hold.target=='female' and hold.performer=='male')
 end
 local broken=V.copy(content);broken.nodes[1].tracks.female='script()'
 local bad=S.compile({docs[1],{source='broken',data=broken}});assert(#bad.warnings==1 and not bad.nodes['hzoi.standing_idle'])
@@ -137,8 +138,8 @@ UE.UObject.Load=load_asset
 local catalog=Catalog.refresh(true)
 local mount='/HZoi_660649D8/Animations/'
 local rear_poses={
- {key='rear_sex',stem='Sx_Doggystyle_S2',hold='holding_hip'},
- {key='rear_sex_lowered_torso',stem='Sx_DoggystyleLoweredTorso_S2',hold='holding_hip'},
+ {key='rear_sex',stem='Sx_Doggystyle_S2',hold='holding_waist'},
+ {key='rear_sex_lowered_torso',stem='Sx_DoggystyleLoweredTorso_S2',hold='holding_waist'},
  {key='rear_sex_pulling_arms',stem='RearSexHoldingArms1_S2',hold='holding_wrist'},
 }
 for _,size in ipairs({'single','queen'})do
@@ -160,7 +161,7 @@ for _,size in ipairs({'single','queen'})do
   assert(node.tracks.male==track('M') and node.tracks.female==track('F'))
   assert(profiles.rules['hzoi.region_attachment'].node_animations[id]==track('MA'))
   assert(not node.gaze.female and node.gaze.male.participant=='female' and node.gaze.male.bones[1]=='pelvis')
-  assert(node.actions[1].type=='vaginal_sex' and node.actions[2].type==pose.hold)
+  assert(#node.actions==2 and node.actions[1].type=='vaginal_sex' and node.actions[2].type==pose.hold)
   for _,field in ipairs({'tasks','voices','sfx','expressions','outfits','task_completion_voices','task_completion_sounds','completion_responses'})do
    assert(V.equal(node[field],catalog.nodes['hzoi.standing_rear'][field]),id..' '..field)
   end

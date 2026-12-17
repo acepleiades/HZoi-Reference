@@ -618,10 +618,38 @@ class AuthoredMetadataTests(unittest.TestCase):
   hand=read('02_standing_hand_job.json');self.assertIn('intimate',hand['tags']);self.assertIn('eager',hand['participant_tags']['female'])
   rear=read('04_standing_rear.json');self.assertIn('bent_over',rear['participant_tags']['female']);self.assertIn('behind_partner',rear['participant_tags']['male'])
   self.assertIn(('holding_wrist','male','female','male'),tuples(rear))
- def test_fellatio_support_is_not_a_handjob_or_hug(self):
-  h=ROOT/'packs/hzoi/scenes/03_male_standing_female_kneeling_fellatio.json'
-  v=validate_scene(json.loads(h.read_text(encoding='utf-8')),self.registry);self.assertEqual({a['type']for a in v['actions']},{'fellatio','holding_penis_at_base'})
-  self.assertTrue(all(a['actor']=='female'and a['target']=='male'and a['performer']=='female'for a in v['actions']))
+ def test_hand_contacts_resolve_with_the_authored_roles(self):
+  pack=load_pack(ROOT/'packs/hzoi.json')
+  m,f='male','female'
+  expected={
+   'standing_idle':[('chest',f,m),('waist',f,m),('waist',m,f)],
+   'standing_hand_job':[('waist',f,m),('waist',m,f)],
+   'male_standing_female_kneeling_fellatio':[('thigh',m,m)],
+   'standing_rear':[('waist',m,f),('wrist',m,f)],
+   'sofa_idle':[('thigh',f,f)],
+   'sofa_handjob':[('waist',m,f)],
+   'sofa_fellatio':[('head',m,f),('testicles',f,m)],
+   'sofa_rear':[('belly',m,f),('thigh',m,f),('hand',f,m)],
+  }
+  for size in ('single','queen'):
+   for pose,holds in {
+    'idle':[('waist',m,f),('chest',f,m)],
+    'fellatio':[('thigh',f,m)],
+    'lying_rubbing_clitoris':[('shoulder',m,f)],
+    'spooning_sex':[('belly',m,f)],
+    'rear_sex':[('waist',m,f)],
+    'rear_sex_lowered_torso':[('waist',m,f)],
+    'rear_sex_pulling_arms':[('wrist',m,f)],
+    'aal_frontal':[('belly',m,f)],
+   }.items():expected['bed_'+size+'_'+pose]=holds
+  scenes={node['id']:node for node in pack['nodes']}
+  for name,holds in expected.items():
+   with self.subTest(scene=name),self.assertNoLogs('scene_metadata',level='WARNING'):
+    node=validate_scene(scenes['hzoi.'+name],self.registry)
+    actual=[(a['type'],a['actor'],a['target'],a['performer']) for a in node['actions'] if a['type'].startswith('holding_')]
+    self.assertCountEqual(actual,[('holding_'+region,actor,target,actor) for region,actor,target in holds])
+    self.assertEqual(node['content_rating'],'GENERAL' if name.endswith('_idle') else 'EXPLICIT')
+  self.assertEqual([a['type'] for a in scenes['hzoi.male_standing_female_kneeling_fellatio']['actions']],['fellatio','holding_thigh'])
   for name in ['fellatio','spanking','gesture']:self.assertNotIn(name,self.registry['tag_names'])
   self.assertIn('fellatio',self.registry['actions']);self.assertIn('spanking',self.registry['actions'])
 

@@ -331,7 +331,7 @@
       "performer": "female"
     },
     {
-      "type": "holding_body",
+      "type": "holding_belly",
       "actor": "male",
       "target": "female",
       "performer": "male"
@@ -341,6 +341,12 @@
       "actor": "male",
       "target": "female",
       "performer": "male"
+    },
+    {
+      "type": "holding_hand",
+      "actor": "female",
+      "target": "male",
+      "performer": "female"
     }
   ],
   "furniture": {

@@ -1,6 +1,6 @@
 # HZoi animation inventory
 
-The reference includes 73 rest-pose AnimSequences at the HZoi 1.7.1 animation
+The reference includes 73 rest-pose AnimSequences at the HZoi 1.7.2 animation
 paths. They match the player pack's skeletons, frame rates and durations.
 Unreal holds the skeleton's reference pose throughout each clip. The native
 validation report verifies zero bone tracks, curves and notifies for each clip.
@@ -51,6 +51,30 @@ placeholder at each of those paths.
 The female solo hub references inZOI's own idle animation. Each loop routes
 to a one-shot on task completion, and each one-shot returns to its own loop.
 
+## Hand placement
+
+**Declare each sustained hold in the scene's `actions` array.** Choose the
+[holding action](https://github.com/acepleiades/SceneZOI/blob/main/docs/scene-metadata.md#holding-a-body-region)
+for the region beneath the palm. A pose tag alone cannot trigger adjustment.
+The `actor` owns the hand and the `target` supplies the contact surface.
+
+In [Sofa Idle](../packs/hzoi/scenes/10_sofa_idle.json), both hands rest on
+the same Zoi's thighs. One entry covers both hands.
+
+```json
+{"type": "holding_thigh", "actor": "female", "target": "female", "performer": "female"}
+```
+
+In [Standing Rear](../packs/hzoi/scenes/04_standing_rear.json), the two hands
+hold different regions. Declare both `holding_waist` and `holding_wrist`.
+SceneZOI adjusts the waist contact and leaves the wrist grip as animated.
+
+With your own motion or the player pack, start each palm close to and
+facing the intended surface. Compare a full loop with
+[Hand Placement](https://github.com/acepleiades/SceneZOI/blob/main/docs/settings.md#hand-placement)
+on and off, then try another body shape and outfit. The reference poses
+let you check the declarations and asset paths only.
+
 ## Timing and asset paths
 
 The [import plan](../imports.json) maps source filenames to the native
@@ -66,9 +90,9 @@ These inventories can guide exports from your own animation rig.
 The HZoi bed idle nodes reuse the framework's neutral bed body tracks.
 The AAL scenes reference a separate library supplied by the player.
 The sofa branch uses `sofa.pair` and a 44 cm authored support plane. Its
-activity tracks contain one-second cycles at 60 fps, with the movement peak
-at frame 30 of each cycle. The full clip lasts ten seconds; it is not one
-ten-second movement cycle.
+original activity tracks contain ten one-second cycles at 60 fps, with the
+movement peak at frame 30 of each cycle. The placeholders retain the timing
+and hold the reference pose.
 [Placement and optional-track examples](authoring-walkthrough.md)
 
 Use the [placeholder generation steps](reference-assets.md#regenerate-the-animation-placeholders)

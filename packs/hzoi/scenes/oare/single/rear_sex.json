@@ -294,7 +294,6 @@
     "male": [
       "kneeling",
       "behind_partner",
-      "energetic",
       "looking_at_partner_pelvis",
       "hand_on_partner_lower_body"
     ],
@@ -313,7 +312,7 @@
       "performer": "male"
     },
     {
-      "type": "holding_hip",
+      "type": "holding_waist",
       "actor": "male",
       "target": "female",
       "performer": "male"

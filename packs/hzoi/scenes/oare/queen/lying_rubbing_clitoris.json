@@ -72,6 +72,12 @@
       "actor": "male",
       "target": "female",
       "performer": "male"
+    },
+    {
+      "type": "holding_shoulder",
+      "actor": "male",
+      "target": "female",
+      "performer": "male"
     }
   ],
   "expressions": {

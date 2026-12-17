@@ -42,13 +42,16 @@ for _,id in ipairs({'hzoi.sofa_idle','hzoi.sofa_handjob'})do
   assert(V.equal(node.gaze[role],{participant=other,component='head',bones={'FACIAL_L_Eye','FACIAL_R_Eye'}}))
  end
 end
-assert(#idle.actions==1 and action(idle,'hug','male').target=='female','The female is not authoring a second embrace')
+assert(V.equal(core.actions,idle.actions))
+assert(#idle.actions==2 and action(idle,'hug','male').target=='female')
+assert(action(idle,'holding_thigh','female').target=='female')
 assert(contains(idle.participant_tags.male,'arm_over_partner_shoulder'))
 local hand=nodes['hzoi.sofa_handjob']
 assert(action(hand,'handjob','female').target=='male'and action(hand,'holding_waist','male').target=='female')
 assert(contains(hand.participant_tags.female,'right_hand_on_partner_penis'))
 local oral=nodes['hzoi.sofa_fellatio']
-assert(#oral.actions==1 and action(oral,'fellatio','female').target=='male','No unrequested hand action')
+assert(#oral.actions==3 and action(oral,'fellatio','female').target=='male')
+assert(action(oral,'holding_head','male').target=='female' and action(oral,'holding_testicles','female').target=='male')
 assert(contains(oral.participant_tags.male,'sitting')and contains(oral.participant_tags.female,'kneeling'))
 assert(contains(oral.participant_tags.female,'on_floor')and contains(oral.participant_tags.female,'on_partner_left'))
 assert(V.equal(oral.gaze.male,{participant='female',component='body',bones={'head'}}))
@@ -60,6 +63,8 @@ for _,value in ipairs(rear.actions)do if value.type=='vaginal_sex'then
  assert(not performers[value.performer]);performers[value.performer]=true
 end end
 assert(performers.male and performers.female,'Both participants actively move')
+assert(action(rear,'holding_belly','male').target=='female' and action(rear,'holding_thigh','male').target=='female')
+assert(action(rear,'holding_hand','female').target=='male')
 assert(not contains(rear.tags,'eye_contact')and contains(rear.participant_tags.female,'facing_away'))
 assert(contains(rear.participant_tags.female,'hand_over_partner_hand'))
 assert(contains(rear.participant_tags.male,'hand_on_partner_lower_body')and contains(rear.participant_tags.male,'hand_on_partner_thigh'))

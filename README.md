@@ -2,10 +2,10 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-**HZoi Reference 1.7.1** is a source snapshot for pack authors. Its scene
-definitions match the HZoi 1.7.1 player pack.
-Use **[SceneZOI 1.11.3 or newer](https://github.com/acepleiades/SceneZOI/releases/latest)**
-to validate and load the role declarations in this snapshot.
+**HZoi Reference** is the authoring edition of **HZoi 1.7.2**. Use
+[SceneZOI 1.14.0 or newer](https://github.com/acepleiades/SceneZOI/releases/tag/v1.14.0)
+to build and validate the examples. The [Hand Placement guide](docs/animations.md#hand-placement)
+shows how to declare holds for different body shapes and outfits.
 
 Explore all 47 scene definitions across the standing, solo, single-bed,
 queen-bed and sofa branches. The repository supplies 73 rest-pose
@@ -36,7 +36,8 @@ For authoring help and collaboration, join the
   require the separately installed Ace Animations Library (AAL).
 - Compare the [sofa idle](packs/hzoi/scenes/10_sofa_idle.json) and
   [sofa activity](packs/hzoi/scenes/13_sofa_rear.json) for a 44 cm authored
-  support plane, role-specific gaze, and two participants performing the same action.
+  support plane, role-specific gaze, hands resting on the same Zoi and
+  one hand resting on a partner's hand.
 - For more detail, see [voices](docs/voices.md), [expressions](docs/expressions.md),
   [shared scene tasks and definition precedence](docs/scene-tasks.md), and the
   [animation inventory](docs/animations.md).

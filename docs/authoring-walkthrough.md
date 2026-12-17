@@ -10,7 +10,7 @@ when checking motion, contact and sound.
 
 ## Match the furniture and the roster
 
-HZoi 1.7.1 has 42 paired definitions and five solo definitions. Each role
+HZoi 1.7.2 has 42 paired definitions and five solo definitions. Each role
 specifies a body and `body_age: "Adult"`. Body age is an appearance
 category, distinct from a growth stage. See
 [SceneZOI's role declarations](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#scenes-and-participants)
@@ -66,6 +66,13 @@ both scene IDs to the same third track. Each **Return...** link leads to
 Female All Fours on the selected bed. This gives six scenes from nine
 tracks while keeping the two navigation paths separate.
 
+Both hands rest on the waist in the first two variations. Pulling Arms
+uses both wrists. Declare one `holding_waist` or `holding_wrist` record
+for the pair. A single record covers both sides of the same region.
+[Hand Placement](animations.md#hand-placement) adjusts the waist grips.
+For Pulling Arms, animate the wrist grips and finger spacing throughout
+the loop. The wrist declaration lets add-ons identify the contact.
+
 HZoi includes these tracks, so the scenes omit `hide_if_tracks_missing`.
 To check that your pack works without an optional library, start with
 SceneZOI and HZoi alone. All three variations should be available on both
@@ -79,14 +86,17 @@ branch uses `sofa.pair`, the same two participant roles, and a 44 cm authored
 support plane. That is the seat height in the animation's reference scene;
 it does not replace the selected sofa profile's measured height.
 
-The scenes keep these details distinct:
+For each [region hold](https://github.com/acepleiades/SceneZOI/blob/main/docs/scene-metadata.md#holding-a-body-region),
+the `actor` supplies the hand and the `target` supplies the contact surface.
+Choose the region under the palm. The following scenes use the same roles
+for different kinds of contact.
 
 | Scene | Contacts and gaze |
 | --- | --- |
-| [Idle](../packs/hzoi/scenes/10_sofa_idle.json) | The female sits on the male's right. He rests an arm over her right shoulder. Both look at the other's eyes; only the male performs the embrace. |
-| [Handjob](../packs/hzoi/scenes/11_sofa_handjob.json) | The seating and eye contact remain. Her right hand performs the action; his hand holds her waist. |
-| [Fellatio](../packs/hzoi/scenes/12_sofa_fellatio.json) | He sits; she kneels on the floor on his left. His gaze targets her head; hers targets his pelvis. |
-| [Rear sex](../packs/hzoi/scenes/13_sofa_rear.json) | She sits on him facing away and both actively move. They look toward each other's head without an `eye_contact` tag. The tags describe lower-body, thigh and overlapping-hand contact without fixing the thigh side. |
+| [Idle](../packs/hzoi/scenes/10_sofa_idle.json) | He rests an arm over her right shoulder. Both look at each other. She rests her hands on her own thighs, so `holding_thigh` uses `female` for both the actor and the target. |
+| [Handjob](../packs/hzoi/scenes/11_sofa_handjob.json) | The seating and eye contact remain. Her right hand performs the action. His hand holds her waist. |
+| [Fellatio](../packs/hzoi/scenes/12_sofa_fellatio.json) | She kneels on the floor to his left. His gaze targets her head and hers targets his pelvis. He supports her head with `holding_head`. Her `holding_testicles` contact goes in the opposite direction. It describes the pose for add-ons without moving her hand. |
+| [Rear sex](../packs/hzoi/scenes/13_sofa_rear.json) | She faces away and both actively move. He holds her belly and thigh. Her hand rests on his, so `holding_hand` goes from female to male. Both look toward each other's head. |
 
 For the last scene, two `vaginal_sex` action records share the same anatomical
 `actor` and `target`, but use different `performer` values. This tells a
