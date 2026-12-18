@@ -16,7 +16,8 @@ local function completed(role)
  return {participant_id=people[role].id,participant_role=role,task={id='excitement',completed=true,completion_index=1}}
 end
 -- Closest pelvis approach, counted from Maya frame 1.
-local rear_peaks={rear_sex=29/60,rear_sex_lowered_torso=28/60,rear_sex_pulling_arms=27/60}
+local rear_peaks={rear_sex=29/60,rear_sex_lowered_torso=28/60,rear_sex_pulling_arms=27/60,
+ aal_prone_sex=30/60,aal_rear_sex_squatting=33/60}
 local completion_count,rubbing_count=0,0
 for _,node in ipairs(source.nodes)do
  local activity,rubbing,solo=false,false,false
@@ -31,7 +32,7 @@ for _,node in ipairs(source.nodes)do
   D.timing(timing,node.duration)
  elseif activity or rubbing then
   local timing=assert(node.movement_timing,node.id..' is missing movement timing')
-  local phase=rear_peaks[node.id:match('^hzoi%.bed_%a+_(rear_sex.*)$')] or .5
+  local phase=rear_peaks[node.id:match('^hzoi%.bed_%a+_(.+)$')] or .5
   assert(node.fps==60 and node.duration==10 and timing.cycles_per_second==(rubbing and .5 or 1),node.id)
   assert(math.abs(timing.peak_phase-phase)<1e-9,node.id)
   D.timing(timing,node.duration)
@@ -77,7 +78,7 @@ for _,node in ipairs(source.nodes)do
   assert(ctx.motion and ctx.source=='male_owner|excitement'and ctx.shakes.male_owner and ctx.shakes.female_owner,'Male completion starts shared slowdown without removing female shaking')
  else assert(not node.completion_responses,'Scenes without tasks stay free of completion responses')end
 end
-assert(completion_count==22 and rubbing_count==4)
+assert(completion_count==26 and rubbing_count==4)
 for _,size in ipairs({'single','queen'})do
  local node=assert(nodes['hzoi.bed_'..size..'_aal_frontal'])
  assert(node.hide_if_tracks_missing)
@@ -103,5 +104,5 @@ for _,node in ipairs(source.nodes)do
   assert(not node.task_completion_sounds.female);count=count+1
  else assert(not node.task_completion_sounds) end
 end
-assert(count==22,'Every scene that allows male excitement to complete registers the one-shot')
+assert(count==26,'Every scene that allows male excitement to complete registers the one-shot')
 print('HZoi completion data passed: standing, bed and sofa timing, inherited slowdown, male pelvis one-shots, and female leg shaking for both foreplay scenes.')

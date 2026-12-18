@@ -38,11 +38,14 @@ OARE_BED_MENU = {
     'sitting': ['idle', 'spread_legs_female', 'female_lying_on_side', 'female_all_fours', 'mounted_female'],
     'female_all_fours': [
         'sitting', 'spread_legs_female', 'female_lying_on_side',
-        'rear_sex', 'rear_sex_lowered_torso', 'rear_sex_pulling_arms',
+        'rear_sex', 'rear_sex_lowered_torso', 'aal_rear_sex_squatting',
+        'aal_prone_sex', 'rear_sex_pulling_arms',
     ],
     'rear_sex': ['female_all_fours'],
     'rear_sex_lowered_torso': ['female_all_fours'],
     'rear_sex_pulling_arms': ['female_all_fours'],
+    'aal_prone_sex': ['female_all_fours'],
+    'aal_rear_sex_squatting': ['female_all_fours'],
     'female_lying_on_side': ['sitting', 'female_all_fours', 'spread_legs_female'],
     'mounted_female': ['sitting', 'reverse_mounted_female', 'female_mounted_sex_kissing'],
     'reverse_mounted_female': ['mounted_female'],
@@ -211,7 +214,7 @@ class CatalogTests(unittest.TestCase):
     def test_bed_menus_group_ratings_then_prioritize_original_hzoi_and_aal_routes(self):
         pack = load_pack(ROOT / 'packs/hzoi.json')
         nodes = {node['id']: node for node in pack['nodes']}
-        self.assertEqual(len(nodes), 47)
+        self.assertEqual(len(nodes), 51)
 
         def routes(scene_id):
             return [edge['target'] for edge in nodes[scene_id]['navigation']]
@@ -233,6 +236,33 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(routes(prefix + scene), [prefix + name for name in expected])
             for parent, child in [('spread_legs_female', 'aal_frontal'), ('mounted_female', 'female_mounted_sex_kissing')]:
                 self.assertEqual([node_id for node_id in nodes if prefix + child in routes(node_id)], [prefix + parent])
+
+    def test_optional_aal_bed_scenes(self):
+        pack = load_pack(ROOT / 'packs/hzoi.json')
+        nodes = {node['id']: node for node in pack['nodes']}
+        tracks = json.loads((ROOT / 'packs/hzoi/profiles/region_attachment.json').read_text(encoding='utf-8'))['node_animations']
+        expected = set()
+        for size in ('single', 'queen'):
+            prefix = f'hzoi.bed_{size}_'
+            for name, stem, parent in (
+                ('aal_frontal', 'AAL_bed_frontal_sex', 'spread_legs_female'),
+                ('aal_prone_sex', 'AAL_bed_prone_sex', 'female_all_fours'),
+                ('aal_rear_sex_squatting', 'AAL_bed_rear_sex_squatting', 'female_all_fours'),
+            ):
+                sid = prefix + name
+                expected.add(sid)
+                node = nodes[sid]
+                def clip(role):
+                    return f'/Game/AAL/Animations/{stem}_{role}.{stem}_{role}'
+                with self.subTest(scene=sid):
+                    self.assertEqual(node['tracks'], {'male': clip('M'), 'female': clip('F')})
+                    self.assertEqual(tracks[sid], clip('MA'))
+                    self.assertEqual(node['furniture'], {'kind': 'bed.' + size, 'surface_height_cm': 0})
+                    self.assertEqual((node['duration'], node['fps']), (10, 60))
+                    self.assertEqual([n['id'] for n in nodes.values() for edge in n['navigation']
+                                      if edge['target'] == sid], [prefix + parent])
+                    self.assertEqual([edge['target'] for edge in node['navigation']], [prefix + parent])
+        self.assertEqual({key for key, node in nodes.items() if node.get('hide_if_tracks_missing')}, expected)
 
     def test_return_first_in_all_production_menus(self):
         pack = load_pack(ROOT / 'packs/hzoi.json')
@@ -641,6 +671,8 @@ class AuthoredMetadataTests(unittest.TestCase):
     'rear_sex_lowered_torso':[('waist',m,f)],
     'rear_sex_pulling_arms':[('wrist',m,f)],
     'aal_frontal':[('belly',m,f)],
+    'aal_prone_sex':[('waist',m,f)],
+    'aal_rear_sex_squatting':[('shoulder',m,f),('back',m,f)],
    }.items():expected['bed_'+size+'_'+pose]=holds
   scenes={node['id']:node for node in pack['nodes']}
   for name,holds in expected.items():

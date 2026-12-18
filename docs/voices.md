@@ -14,8 +14,8 @@ same Zoi across scenes and save files.
 Follow the [Mature archetype](../packs/hzoi/voices/archetype_mature.json),
 the [Sex context](../packs/hzoi/voices/context_sex.json), and
 [one compatible set](../packs/hzoi/voices/set_megu_hiiragi_mature_sex.json).
-In [Standing Rear](../packs/hzoi/scenes/04_standing_rear.json) and all three
-[bed rear variations](authoring-walkthrough.md#share-tracks-across-two-bed-sizes),
+In [Standing Rear](../packs/hzoi/scenes/04_standing_rear.json) and all five
+[positions under Female All Fours](authoring-walkthrough.md#share-tracks-across-two-bed-sizes),
 the female role requests `sex`, so SceneZOI plays clips from the set selected for her.
 A player who chose None for that character or context still gets silence.
 

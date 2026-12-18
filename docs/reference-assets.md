@@ -8,7 +8,7 @@ assets with [SceneZOI's authoring tools](https://github.com/acepleiades/SceneZOI
 
 Clone [SceneZOI](https://github.com/acepleiades/SceneZOI) next to this
 checkout, or provide its path with `--framework`. Use **SceneZOI 1.14.0 or
-newer** for HZoi Reference 1.7.2. Check the build output for missing
+newer** for HZoi Reference 1.8.0. Check the build output for missing
 actions or tags. SceneZOI skips unrecognized entries, so a scene can load
 even if a [hand contact](animations.md#hand-placement) is missing.
 On Windows, run the following commands from HZoi Reference.

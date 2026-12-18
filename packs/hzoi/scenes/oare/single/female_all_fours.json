@@ -95,9 +95,19 @@
       "priority": 3001
     },
     {
+      "id": "aal_rear_sex_squatting",
+      "target": "hzoi.bed_single_aal_rear_sex_squatting",
+      "priority": 3002
+    },
+    {
+      "id": "aal_prone_sex",
+      "target": "hzoi.bed_single_aal_prone_sex",
+      "priority": 3003
+    },
+    {
       "id": "rear_sex_pulling_arms",
       "target": "hzoi.bed_single_rear_sex_pulling_arms",
-      "priority": 3002
+      "priority": 3004
     }
   ],
   "actions": [

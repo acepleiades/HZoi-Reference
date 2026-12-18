@@ -10,7 +10,7 @@ when checking motion, contact and sound.
 
 ## Match the furniture and the roster
 
-HZoi 1.7.2 has 42 paired definitions and five solo definitions. Each role
+HZoi 1.8.0 has 46 paired definitions and five solo definitions. Each role
 specifies a body and `body_age: "Adult"`. Body age is an appearance
 category, distinct from a growth stage. See
 [SceneZOI's role declarations](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#scenes-and-participants)
@@ -50,33 +50,31 @@ clearance in game on the actual furniture.
 Follow **HZoi Bed Idle → Sitting Apart → Female All Fours** on a
 [single bed](../packs/hzoi/scenes/oare/single/female_all_fours.json) or a
 [queen bed](../packs/hzoi/scenes/oare/queen/female_all_fours.json).
-Each idle offers the same three activities to an eligible pair. Open the
+Both idles offer up to five activities to an eligible pair. Open the
 two files in any row and compare `furniture.kind`, `tracks` and the target
 of **Return...**.
 
-| Variation | Single bed | Queen bed | Menu priority | Peak phase |
+| Position | Single bed | Queen bed | Menu priority | Peak phase |
 | --- | --- | --- | --- | --- |
 | Rear Sex | [Scene](../packs/hzoi/scenes/oare/single/rear_sex.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex.json) | 3000 | 29/60 |
 | Lowered Torso | [Scene](../packs/hzoi/scenes/oare/single/rear_sex_lowered_torso.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex_lowered_torso.json) | 3001 | 28/60 |
-| Pulling Arms | [Scene](../packs/hzoi/scenes/oare/single/rear_sex_pulling_arms.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex_pulling_arms.json) | 3002 | 27/60 |
+| Rear Sex Squatting (AAL) | [Scene](../packs/hzoi/scenes/oare/single/aal_rear_sex_squatting.json) | [Scene](../packs/hzoi/scenes/oare/queen/aal_rear_sex_squatting.json) | 3002 | 33/60 |
+| Prone Sex (AAL) | [Scene](../packs/hzoi/scenes/oare/single/aal_prone_sex.json) | [Scene](../packs/hzoi/scenes/oare/queen/aal_prone_sex.json) | 3003 | 30/60 |
+| Pulling Arms | [Scene](../packs/hzoi/scenes/oare/single/rear_sex_pulling_arms.json) | [Scene](../packs/hzoi/scenes/oare/queen/rear_sex_pulling_arms.json) | 3004 | 27/60 |
 
 Both files in a row use the same two body tracks. The
 [attachment profile](../packs/hzoi/profiles/region_attachment.json) maps
 both scene IDs to the same third track. Each **Return...** link leads to
-Female All Fours on the selected bed. This gives six scenes from nine
-tracks while keeping the two navigation paths separate.
+Female All Fours on the selected bed. HZoi supplies nine tracks for the
+three bundled positions. The two optional positions share six more tracks
+across both bed sizes.
 
-Both hands rest on the waist in the first two variations. Pulling Arms
-uses both wrists. Declare one `holding_waist` or `holding_wrist` record
-for the pair. A single record covers both sides of the same region.
-[Hand Placement](animations.md#hand-placement) adjusts the waist grips.
-For Pulling Arms, animate the wrist grips and finger spacing throughout
-the loop. The wrist declaration lets add-ons identify the contact.
-
-HZoi includes these tracks, so the scenes omit `hide_if_tracks_missing`.
-To check that your pack works without an optional library, start with
-SceneZOI and HZoi alone. All three variations should be available on both
-bed sizes in a session that allows Explicit scenes for the pair.
+One `holding_waist` declaration covers both palms in Rear Sex, Lowered
+Torso and Prone Sex. For Rear Sex Squatting, use the
+[shoulder region](animations.md#hand-placement) where the palms touch
+the shoulder blades. Pulling Arms uses `holding_wrist` so add-ons can
+identify the contact. Animate the wrist grips and finger spacing
+throughout that loop.
 
 ## Describe a sofa scene accurately
 
@@ -119,19 +117,26 @@ player-pack scenes, not visible motion in the placeholders.
 
 ## Offer an optional animation library
 
-Only [Missionary on a queen bed](../packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
+Compare [Missionary on a queen bed](../packs/hzoi/scenes/09_queen_bed_aal_frontal.json)
 and its [single-bed counterpart](../packs/hzoi/scenes/09_single_bed_aal_frontal.json)
-reference body tracks from Ace Animations Library (AAL). The
-[coverage attachment profile](../packs/hzoi/profiles/region_attachment.json)
-maps the corresponding attachment track. With `hide_if_tracks_missing` enabled,
-SceneZOI shows each scene and its menu link only when all required tracks load
-and match the authored timing. A player without AAL can still use the rest
-of HZoi. The reference keeps these paths so you can see the real setup.
+with the two AAL positions above. All six definitions reference external
+body tracks under `/Game/AAL/Animations/`. The
+[attachment profile](../packs/hzoi/profiles/region_attachment.json)
+maps the third track by scene ID. Set `hide_if_tracks_missing` to `true`
+on each optional scene so SceneZOI can hide that scene and its menu link
+when the required tracks are unavailable. The three bundled positions omit
+this flag.
 
-Use this pattern whenever players can install a library separately. Test
-both configurations after restarting the game. With the library mounted,
-check the loop, attachment sync, and Exit. Without it, check the menu and
-API search results.
+Restart the game between checks and use an eligible pair on each bed size.
+
+| Installed AAL release | Spread Legs Female | Female All Fours |
+| --- | --- | --- |
+| None | Missionary hidden | Three bundled positions |
+| 1.0.x | Missionary available | Three bundled positions |
+| 1.1.0 | Missionary available | All five positions |
+
+Check the same destinations in API search results. For each available
+position, test attachment sync, **Return...** and **Exit**.
 [Optional animation tracks](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#optional-animation-assets)
 
 ## Let each character keep their voice

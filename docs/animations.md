@@ -1,6 +1,6 @@
 # HZoi animation inventory
 
-The reference includes 73 rest-pose AnimSequences at the HZoi 1.7.2 animation
+The reference includes 73 rest-pose AnimSequences at the HZoi 1.8.0 animation
 paths. They match the player pack's skeletons, frame rates and durations.
 Unreal holds the skeleton's reference pose throughout each clip. The native
 validation report verifies zero bone tracks, curves and notifies for each clip.
@@ -36,9 +36,23 @@ these twelve sets. Each frame count measures intervals at 60 fps.
 | `KissingRubbingClitoris_S2`, `LyingRubbingClitoris_S2`, `SpooningSex_S2` | F, M, MA | 600 frames (10 s) |
 | `Sx_Doggystyle_S2`, `Sx_DoggystyleLoweredTorso_S2`, `RearSexHoldingArms1_S2` | F, M, MA | 600 frames (10 s) |
 
-The final row supplies the [three variations under Female All Fours](authoring-walkthrough.md#share-tracks-across-two-bed-sizes).
+The final row supplies the [three bundled positions under Female All Fours](authoring-walkthrough.md#share-tracks-across-two-bed-sizes).
 The player pack includes all nine tracks. This checkout supplies a rest-pose
 placeholder at each of those paths.
+
+## Optional AAL tracks
+
+Each row uses three synchronized tracks at 60 fps over ten seconds. Both
+bed sizes share the same `_F` and `_M` tracks and use the same `_MA` track
+in the [attachment profile](../packs/hzoi/profiles/region_attachment.json).
+The player supplies these nine tracks separately. They are outside the
+73 HZoi placeholders and the HZoi import plan.
+
+| Position | Object stem in `/Game/AAL/Animations/` | Parent idle |
+| --- | --- | --- |
+| Missionary | `AAL_bed_frontal_sex` | Spread Legs Female |
+| Rear Sex Squatting | `AAL_bed_rear_sex_squatting` | Female All Fours |
+| Prone Sex | `AAL_bed_prone_sex` | Female All Fours |
 
 ## Standing solo tracks
 
@@ -68,6 +82,13 @@ the same Zoi's thighs. One entry covers both hands.
 In [Standing Rear](../packs/hzoi/scenes/04_standing_rear.json), the two hands
 hold different regions. Declare both `holding_waist` and `holding_wrist`.
 SceneZOI adjusts the waist contact and leaves the wrist grip as animated.
+
+In [Rear Sex Squatting](../packs/hzoi/scenes/oare/queen/aal_rear_sex_squatting.json),
+both palms rest on the upper back near the shoulder blades. SceneZOI
+uses `holding_shoulder` to fit the hands there. The `holding_back` action
+describes the contact for add-ons and cannot trigger adjustment on its own
+in SceneZOI 1.14.0. In [Prone Sex](../packs/hzoi/scenes/oare/queen/aal_prone_sex.json),
+one `holding_waist` action covers both hands.
 
 With your own motion or the player pack, start each palm close to and
 facing the intended surface. Compare a full loop with

@@ -63,11 +63,12 @@ effects using the same task.
   shake lasts three seconds. Her completion can shake her legs without
   restarting the shared motion.
 
-The [three rear sex variations on beds](authoring-walkthrough.md#share-tracks-across-two-bed-sizes)
+The [five positions under Female All Fours](authoring-walkthrough.md#share-tracks-across-two-bed-sizes)
 use the same completion responses. Each ten-second loop has ten one-second
-cycles. Measure `peak_phase` from the first sample of a cycle. The peaks
-occur 29, 28 and 27 frames into the respective cycles at 60 fps. Each
-variation keeps its timing on both bed sizes.
+cycles. Count frames from the first sample at 60 fps and divide by 60
+to get `peak_phase`. The peaks fall 29 frames into the cycle for Rear Sex,
+28 for Lowered Torso, 33 for Rear Sex Squatting, 30 for Prone Sex and 27
+for Pulling Arms. Keep the same phase on both bed sizes.
 
 The task resets and publishes its completion event independently of the
 presentation. Putting effects on each scene lets other packs share the

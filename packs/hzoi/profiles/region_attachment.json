@@ -58,7 +58,11 @@
     "hzoi.bed_single_rear_sex_pulling_arms": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA",
     "hzoi.bed_queen_rear_sex": "/HZoi_660649D8/Animations/Sx_Doggystyle_S2_MA.Sx_Doggystyle_S2_MA",
     "hzoi.bed_queen_rear_sex_lowered_torso": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_MA.Sx_DoggystyleLoweredTorso_S2_MA",
-    "hzoi.bed_queen_rear_sex_pulling_arms": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA"
+    "hzoi.bed_queen_rear_sex_pulling_arms": "/HZoi_660649D8/Animations/RearSexHoldingArms1_S2_MA.RearSexHoldingArms1_S2_MA",
+    "hzoi.bed_single_aal_prone_sex": "/Game/AAL/Animations/AAL_bed_prone_sex_MA.AAL_bed_prone_sex_MA",
+    "hzoi.bed_single_aal_rear_sex_squatting": "/Game/AAL/Animations/AAL_bed_rear_sex_squatting_MA.AAL_bed_rear_sex_squatting_MA",
+    "hzoi.bed_queen_aal_prone_sex": "/Game/AAL/Animations/AAL_bed_prone_sex_MA.AAL_bed_prone_sex_MA",
+    "hzoi.bed_queen_aal_rear_sex_squatting": "/Game/AAL/Animations/AAL_bed_rear_sex_squatting_MA.AAL_bed_rear_sex_squatting_MA"
   },
   "legacy_layers": [
     "SceneZOI_Prototype_MaleAnatomy"
