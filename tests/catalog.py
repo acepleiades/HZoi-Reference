@@ -159,8 +159,13 @@ class CatalogTests(unittest.TestCase):
         oare_intervals = {f'{stem}_{role}.fbx': frames for stem, frames in OARE_BED_TRACK_INTERVALS.items()
                           for role in ('F', 'M', 'MA')}
         converted_intervals = {**oare_intervals, **SOLO_TRACK_INTERVALS}
-        self.assertEqual(len(inventory), 34 + len(converted_intervals))
-        self.assertEqual(len(imports), 34 + len(converted_intervals))
+        shower_frames = {'HZoi_shower_idle_MA.fbx': (0, 180)}
+        for name, start in [('handjob', 1), ('fellatio', 1), ('rear_sex_grabbing_breasts', 0)]:
+            for role in ('F', 'M', 'MA'):
+                shower_frames[f'HZoi_shower_{name}_{role}.fbx'] = (start, start + 600)
+        self.assertEqual(len(inventory), 34 + len(converted_intervals) + len(shower_frames))
+        self.assertEqual(len(imports), len(inventory))
+        self.assertTrue(shower_frames.keys() <= inventory.keys())
         self.assertEqual({x['source'] for x in imports}, set(inventory))
         self.assertTrue(set(converted_intervals) <= set(inventory))
         for entry in imports:
@@ -172,6 +177,10 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(clip['limb_node_count'], 150)
             take = clip['takes'][0]
             filename = entry['source']
+            if filename in shower_frames:
+                self.assertEqual((take['start_frame'], take['end_frame']), shower_frames[filename], filename)
+                self.assertEqual(entry['skeleton'], 'attachment' if filename.endswith('_MA.fbx') else 'body')
+                continue
             if filename in converted_intervals:
                 self.assertEqual(take['start_frame'], 1, filename)
                 self.assertEqual(take['end_frame'], 1 + converted_intervals[filename], filename)
@@ -214,7 +223,7 @@ class CatalogTests(unittest.TestCase):
     def test_bed_menus_group_ratings_then_prioritize_original_hzoi_and_aal_routes(self):
         pack = load_pack(ROOT / 'packs/hzoi.json')
         nodes = {node['id']: node for node in pack['nodes']}
-        self.assertEqual(len(nodes), 51)
+        self.assertEqual(len(nodes), 55)
 
         def routes(scene_id):
             return [edge['target'] for edge in nodes[scene_id]['navigation']]
@@ -656,6 +665,10 @@ class AuthoredMetadataTests(unittest.TestCase):
    'standing_hand_job':[('waist',f,m),('waist',m,f)],
    'male_standing_female_kneeling_fellatio':[('thigh',m,m)],
    'standing_rear':[('waist',m,f),('wrist',m,f)],
+   'shower_idle':[('waist',m,f),('chest',f,m)],
+   'shower_handjob':[],
+   'shower_fellatio':[],
+   'shower_rear':[('chest',m,f)],
    'sofa_idle':[('thigh',f,f)],
    'sofa_handjob':[('waist',m,f)],
    'sofa_fellatio':[('head',m,f),('testicles',f,m)],

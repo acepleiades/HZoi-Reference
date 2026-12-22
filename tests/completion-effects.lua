@@ -78,7 +78,7 @@ for _,node in ipairs(source.nodes)do
   assert(ctx.motion and ctx.source=='male_owner|excitement'and ctx.shakes.male_owner and ctx.shakes.female_owner,'Male completion starts shared slowdown without removing female shaking')
  else assert(not node.completion_responses,'Scenes without tasks stay free of completion responses')end
 end
-assert(completion_count==26 and rubbing_count==4)
+assert(completion_count==29 and rubbing_count==4)
 for _,size in ipairs({'single','queen'})do
  local node=assert(nodes['hzoi.bed_'..size..'_aal_frontal'])
  assert(node.hide_if_tracks_missing)
@@ -104,5 +104,5 @@ for _,node in ipairs(source.nodes)do
   assert(not node.task_completion_sounds.female);count=count+1
  else assert(not node.task_completion_sounds) end
 end
-assert(count==26,'Every scene that allows male excitement to complete registers the one-shot')
-print('HZoi completion data passed: standing, bed and sofa timing, inherited slowdown, male pelvis one-shots, and female leg shaking for both foreplay scenes.')
+assert(count==29,'Every scene that allows male excitement to complete registers the one-shot')
+print('HZoi completion data passed: standing, bed, sofa and shower timing, inherited slowdown, male pelvis one-shots, and female leg shaking for both foreplay scenes.')

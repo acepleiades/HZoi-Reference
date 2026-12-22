@@ -7,8 +7,8 @@ assets with [SceneZOI's authoring tools](https://github.com/acepleiades/SceneZOI
 ## Build and test the example
 
 Clone [SceneZOI](https://github.com/acepleiades/SceneZOI) next to this
-checkout, or provide its path with `--framework`. Use **SceneZOI 1.14.0 or
-newer** for HZoi Reference 1.8.0. Check the build output for missing
+checkout, or provide its path with `--framework`. Use **SceneZOI 1.15.0 or
+newer** for HZoi Reference 1.9.0. Check the build output for missing
 actions or tags. SceneZOI skips unrecognized entries, so a scene can load
 even if a [hand contact](animations.md#hand-placement) is missing.
 On Windows, run the following commands from HZoi Reference.
@@ -51,9 +51,9 @@ Use a separate ModKit-registered project for this example. The native package ID
 is `HZoi_660649D8`, the same ID used by the player and production projects.
 Do not install the reference over the player pack.
 
-The [ModKit overlay](../modkit/HZoi_660649D8/) includes 73 rest-pose animation
+The [ModKit overlay](../modkit/HZoi_660649D8/) includes 83 rest-pose animation
 placeholders and 9 supporting native assets. Importing the 702 silent WAVs
-brings the working project to the 784 assets listed in the
+brings the working project to the 794 assets listed in the
 [asset inventory](../asset-inventory.json).
 See the [animation inventory](animations.md) for clip timing.
 
@@ -97,9 +97,11 @@ and erase their visible tracks: old animation data or import metadata may
 remain in the package.
 
 Use a separate ModKit project registered as `HZoi_660649D8`, with the
-supporting attachment skeleton available at its original path. Start with
-no `Content/Animations` folder in that working project. Do not point this
-command at the production HZoi project or the installed player pack.
+supporting attachment skeleton available at its original path. For a fresh
+build, start without a `Content/Animations` folder. For an update, you can
+reuse the verified placeholders from this checkout and generate only the
+missing clips. Keep `Content/Audio` out of the project during this step.
+Never point this command at the production project or the installed player pack.
 
 ```powershell
 $modkitRoot = (Resolve-Path "../inZOIModKit").Path

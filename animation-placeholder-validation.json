@@ -877,6 +877,126 @@
       "curve_count": 0,
       "notify_count": 0,
       "sha256": "e837e386f76e904bdc7c1415f0ab7c53bf2cc3612a1a939263bfc6899a11481e"
+    },
+    {
+      "asset": "Animations/HZoi_shower_idle_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_idle_MA.HZoi_shower_idle_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 3.0,
+      "fps": 60,
+      "number_of_frames": 180,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "bf410ed7f054d851dea861fbd994bf7e3ffad4b3c3783762409bdb1e867bf7cf"
+    },
+    {
+      "asset": "Animations/HZoi_shower_handjob_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_handjob_F.HZoi_shower_handjob_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "3ad6d5f762576c168d2f275f734d7aad942922d066f5f8bd6d550ffa5b9d8645"
+    },
+    {
+      "asset": "Animations/HZoi_shower_handjob_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_handjob_M.HZoi_shower_handjob_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "653a84e05bd8d6dede2c4a11fe29e850b60e0aaf6218d5e31cbb657e41571d5b"
+    },
+    {
+      "asset": "Animations/HZoi_shower_handjob_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_handjob_MA.HZoi_shower_handjob_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "39be389f3cf7b955d68d1301fe207dc019b7b5c7d2707bbf44c3cac33370d309"
+    },
+    {
+      "asset": "Animations/HZoi_shower_fellatio_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_F.HZoi_shower_fellatio_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "035e3bd94dc442c964db8ab736af4b7807aa53e0f7a23a0a32074efabe8588ca"
+    },
+    {
+      "asset": "Animations/HZoi_shower_fellatio_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_M.HZoi_shower_fellatio_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "9153d1b5006998af026b0b3747393a7256a0518d928a329c859e25497a26aaab"
+    },
+    {
+      "asset": "Animations/HZoi_shower_fellatio_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_MA.HZoi_shower_fellatio_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "feef1bb71ab4fc0052027d7a623462ed304d146d334849c23a8e40d32c7cd4d7"
+    },
+    {
+      "asset": "Animations/HZoi_shower_rear_sex_grabbing_breasts_F.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_F.HZoi_shower_rear_sex_grabbing_breasts_F",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "9970dcc4ad48c416daf5e990bae3941eee5723a285ff2d3744d7ea5194659601"
+    },
+    {
+      "asset": "Animations/HZoi_shower_rear_sex_grabbing_breasts_M.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_M.HZoi_shower_rear_sex_grabbing_breasts_M",
+      "skeleton": "/Game/Characters/Skeletons/SK_Base.SK_Base",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "54a74991d0a7b71952fb10095ee1a6f5a12444fc9528f2a085d8cd1c1e7c3dbb"
+    },
+    {
+      "asset": "Animations/HZoi_shower_rear_sex_grabbing_breasts_MA.uasset",
+      "object_path": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_MA.HZoi_shower_rear_sex_grabbing_breasts_MA",
+      "skeleton": "/HZoi_660649D8/Attachments/HZoi_MaleAnatomy_Skeleton.HZoi_MaleAnatomy_Skeleton",
+      "duration_seconds": 10.0,
+      "fps": 60,
+      "number_of_frames": 600,
+      "bone_track_count": 0,
+      "curve_count": 0,
+      "notify_count": 0,
+      "sha256": "92e4c485a1f3d73a857ea9527fac554f6c336a44a33f479ccbc5b20d2ecf6bd7"
     }
   ]
 }

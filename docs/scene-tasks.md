@@ -70,6 +70,12 @@ to get `peak_phase`. The peaks fall 29 frames into the cycle for Rear Sex,
 28 for Lowered Torso, 33 for Rear Sex Squatting, 30 for Prone Sex and 27
 for Pulling Arms. Keep the same phase on both bed sizes.
 
+Compare the three [shower activities](authoring-walkthrough.md#support-direct-entry-into-a-shower-scene).
+All three use one cycle per second with a peak halfway through the cycle.
+Shower Handjob and Shower Fellatio cap the female role at 50%.
+Shower Rear allows both roles to reach 100%. The same timing can support
+different task rules.
+
 The task resets and publishes its completion event independently of the
 presentation. Putting effects on each scene lets other packs share the
 meter without inheriting HZoi effects. Use a different task ID if a pack

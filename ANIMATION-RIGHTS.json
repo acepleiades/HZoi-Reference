@@ -418,6 +418,66 @@
       "source_sha256": "5884bf4d63fb91391599df1333e4b468eadaa70fe32a15822ab96b2a329c38d4",
       "asset": "/HZoi_660649D8/Animations/Sx_DoggystyleLoweredTorso_S2_MA.Sx_DoggystyleLoweredTorso_S2_MA",
       "editor_asset_sha256": "8cc7e4184ce6d663da60943dcfea0d25302e7fc88f4893e334ae42ec9b7f4242"
+    },
+    {
+      "source": "HZoi_shower_idle_MA.fbx",
+      "source_sha256": "2482c3689bb718eae749d55753ddc42acbc0607390e11c0beb9d1af7f752e6c2",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_idle_MA.HZoi_shower_idle_MA",
+      "editor_asset_sha256": "d3a6d09f3e7e0c601efcd7c03deb3dca17ce38b18780764e98d64180e5a791aa"
+    },
+    {
+      "source": "HZoi_shower_handjob_F.fbx",
+      "source_sha256": "5fa28e2006dae0bb0b3bc1a036b1312e7300fdc51b6862f4befb103f6e64e806",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_handjob_F.HZoi_shower_handjob_F",
+      "editor_asset_sha256": "b94dfafd65f8b16aa3db938100c764fc0b77ee9893170403e8c26de13af3c994"
+    },
+    {
+      "source": "HZoi_shower_handjob_M.fbx",
+      "source_sha256": "d39065cdd990d23036a37a45335d08bd79b5816c8872a3a8bdd9034a8eafc850",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_handjob_M.HZoi_shower_handjob_M",
+      "editor_asset_sha256": "5613f10563b239d2b7cf28015ee2713658dbbf1083c7382d740fd2a6fe6c33d3"
+    },
+    {
+      "source": "HZoi_shower_handjob_MA.fbx",
+      "source_sha256": "7a4eb5fac20a3c74590dc9a04562c1973200d36288e0c61e5cea6589490bb2ba",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_handjob_MA.HZoi_shower_handjob_MA",
+      "editor_asset_sha256": "530a1d4f64ae6f31a5046fdae0b899f75fb665fd1e5ecb2f8f49c14befa891e4"
+    },
+    {
+      "source": "HZoi_shower_fellatio_F.fbx",
+      "source_sha256": "b682e745527705440b7c7145c6d312a7ea8fb2f8eedea03916ca11f6a46c6c67",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_F.HZoi_shower_fellatio_F",
+      "editor_asset_sha256": "4c29414db1c9f8f9192967fb57989abbccaa9df1b8824f70da86a2c041a34352"
+    },
+    {
+      "source": "HZoi_shower_fellatio_M.fbx",
+      "source_sha256": "45dfde9c8a067fbdc665000e82ffb5ef48db3b57db223eb673cb992504d4577c",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_M.HZoi_shower_fellatio_M",
+      "editor_asset_sha256": "8e49ced5236baeb77b3a00836b11504df3cf6e13206908b08f796d09cb5e196e"
+    },
+    {
+      "source": "HZoi_shower_fellatio_MA.fbx",
+      "source_sha256": "261b5a35e58700a6f7f22bd42b443598f05bb9e7ab3c7d207299aa7a8c4ff52c",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_fellatio_MA.HZoi_shower_fellatio_MA",
+      "editor_asset_sha256": "9518201058c48565d76b846e842c500208fb419759d721db84ee9dbc043926a5"
+    },
+    {
+      "source": "HZoi_shower_rear_sex_grabbing_breasts_F.fbx",
+      "source_sha256": "b2ba345c031fb8b962ebe9f88b298f1304544b6596e713d3da301a3263cab7cf",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_F.HZoi_shower_rear_sex_grabbing_breasts_F",
+      "editor_asset_sha256": "9f83512d6fafa7cf09715cd2c9e823146f1a11aab4adcd2275d64c40cb56fb82"
+    },
+    {
+      "source": "HZoi_shower_rear_sex_grabbing_breasts_M.fbx",
+      "source_sha256": "7d464f30846b8ddfe615c4461908a545f8285f671adbcb4e6f285e8b1211ee0e",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_M.HZoi_shower_rear_sex_grabbing_breasts_M",
+      "editor_asset_sha256": "08ba50703f513cb3f8e15a6e6edad237526658cd4c26e03679cb822da1596cfe"
+    },
+    {
+      "source": "HZoi_shower_rear_sex_grabbing_breasts_MA.fbx",
+      "source_sha256": "e24ccfaec5b46235686beb150ae937c9031b22fda229cb16b0a847790e952dee",
+      "asset": "/HZoi_660649D8/Animations/HZoi_shower_rear_sex_grabbing_breasts_MA.HZoi_shower_rear_sex_grabbing_breasts_MA",
+      "editor_asset_sha256": "c1923d217a5a4dbc7c81928c0feb118c00d3abfcca634c232700462f600a4a2f"
     }
   ],
   "excluded_animations": [
@@ -461,14 +521,16 @@
   "other_exclusions": [
     {
       "id": "framework_code_and_neutral_idles",
-      "description": "SceneZOI framework/SDK code and all six neutral body idles keep their applicable GPL grants. SceneZOI supplies the neutral bed body idles referenced by HZoi. Standing and sofa body idle copies are separately identified in excluded_animations. GPL-3.0-only.txt is the separate GPL text, not the license for the rest of HZoi.",
+      "description": "SceneZOI framework/SDK code and the neutral body idles keep their applicable GPL grants. SceneZOI supplies the neutral bed and shower body idles referenced by HZoi. Standing and sofa body idle copies are separately identified in excluded_animations. GPL-3.0-only.txt is the separate GPL text, not the license for the rest of HZoi.",
       "assets": [
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_F.SceneZOI_Standing_idle_F",
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Standing_idle_M.SceneZOI_Standing_idle_M",
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Bed_idle_F.SceneZOI_Bed_idle_F",
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Bed_idle_M.SceneZOI_Bed_idle_M",
         "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Sofa_idle_F.SceneZOI_Sofa_idle_F",
-        "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Sofa_idle_M.SceneZOI_Sofa_idle_M"
+        "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Sofa_idle_M.SceneZOI_Sofa_idle_M",
+        "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Shower_idle_M.SceneZOI_Shower_idle_M",
+        "/SceneZOI_93C44199/SceneZOI/Animations/SceneZOI_Shower_idle_F.SceneZOI_Shower_idle_F"
       ]
     },
     {

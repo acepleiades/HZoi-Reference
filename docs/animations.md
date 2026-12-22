@@ -1,6 +1,6 @@
 # HZoi animation inventory
 
-The reference includes 73 rest-pose AnimSequences at the HZoi 1.8.0 animation
+The reference includes 83 rest-pose AnimSequences at the HZoi 1.9.0 animation
 paths. They match the player pack's skeletons, frame rates and durations.
 Unreal holds the skeleton's reference pose throughout each clip. The native
 validation report verifies zero bone tracks, curves and notifies for each clip.
@@ -23,6 +23,10 @@ shows the paths and timing retained for those examples.
 | `HZoi_sofa_handjob` | F, M, MA | 10 s |
 | `HZoi_sofa_fellatio` | F, M, MA | 10 s |
 | `HZoi_sofa_rear_sex` | F, M, MA | 10 s |
+| `HZoi_shower_idle` | MA | 3 s |
+| `HZoi_shower_handjob` | F, M, MA | 10 s |
+| `HZoi_shower_fellatio` | F, M, MA | 10 s |
+| `HZoi_shower_rear_sex_grabbing_breasts` | F, M, MA | 10 s |
 
 ## Converted bed tracks
 
@@ -46,7 +50,7 @@ Each row uses three synchronized tracks at 60 fps over ten seconds. Both
 bed sizes share the same `_F` and `_M` tracks and use the same `_MA` track
 in the [attachment profile](../packs/hzoi/profiles/region_attachment.json).
 The player supplies these nine tracks separately. They are outside the
-73 HZoi placeholders and the HZoi import plan.
+83 HZoi placeholders and the HZoi import plan.
 
 | Position | Object stem in `/Game/AAL/Animations/` | Parent idle |
 | --- | --- | --- |
@@ -87,7 +91,7 @@ In [Rear Sex Squatting](../packs/hzoi/scenes/oare/queen/aal_rear_sex_squatting.j
 both palms rest on the upper back near the shoulder blades. SceneZOI
 uses `holding_shoulder` to fit the hands there. The `holding_back` action
 describes the contact for add-ons and cannot trigger adjustment on its own
-in SceneZOI 1.14.0. In [Prone Sex](../packs/hzoi/scenes/oare/queen/aal_prone_sex.json),
+in SceneZOI 1.15.0. In [Prone Sex](../packs/hzoi/scenes/oare/queen/aal_prone_sex.json),
 one `holding_waist` action covers both hands.
 
 With your own motion or the player pack, start each palm close to and
@@ -108,7 +112,10 @@ reference skeleton and timing for each replacement. The
 the verified empty animation data and hashes of the generated packages.
 These inventories can guide exports from your own animation rig.
 
-The HZoi bed idle nodes reuse the framework's neutral bed body tracks.
+The bed and shower idles reuse SceneZOI's neutral body tracks. That leaves
+only an MA track for each idle in the table. The [attachment profile](../packs/hzoi/profiles/region_attachment.json)
+maps both `scenezoi.shower_idle` and `hzoi.shower_idle` to the same three-second
+clip. Each shower activity has its own set of three tracks.
 The AAL scenes reference a separate library supplied by the player.
 The sofa branch uses `sofa.pair` and a 44 cm authored support plane. Its
 original activity tracks contain ten one-second cycles at 60 fps, with the

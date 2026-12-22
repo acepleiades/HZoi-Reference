@@ -10,7 +10,7 @@ when checking motion, contact and sound.
 
 ## Match the furniture and the roster
 
-HZoi 1.8.0 has 46 paired definitions and five solo definitions. Each role
+HZoi 1.9.0 has 50 paired definitions and five solo definitions. Each role
 specifies a body and `body_age: "Adult"`. Body age is an appearance
 category, distinct from a growth stage. See
 [SceneZOI's role declarations](https://github.com/acepleiades/SceneZOI/blob/main/docs/authoring.md#scenes-and-participants)
@@ -114,6 +114,29 @@ Gaze chooses an eye target. It does not repair a head or body pose, so keep
 head movement in the animation and test the result from several camera angles.
 These reference assets stay in rest pose: their metadata describes the intended
 player-pack scenes, not visible motion in the placeholders.
+
+## Support direct entry into a shower scene
+
+Compare [Shower Idle](../packs/hzoi/scenes/14_shower_idle.json) with
+[Shower Rear](../packs/hzoi/scenes/17_shower_rear.json). A gameplay mod can
+start either scene directly. If only the idle sets the outfit, a Zoi who
+skips it can step into the shower fully dressed.
+
+- Give **each** scene the same `outfits` rules for both roles. The four
+  examples remove regular clothes, set `preserve_swimwear` to `true` and
+  leave accessories in place. Test each route with everyday clothes and
+  again with swimwear.
+- Keep `furniture.kind` set to `shower.booth` throughout the branch. The
+  reference animations place the tray 5.08 cm above the booth origin, so
+  they use `surface_height_cm: 5.08`. Use the height from your own rig.
+  [SceneZOI](https://github.com/acepleiades/SceneZOI/blob/main/docs/furniture.md#shower-booths)
+  reserves the booth and manages the spray, water sound and mist.
+- Match the holds to the pose. In the idle, the male role uses
+  `holding_waist` and the female role uses `holding_chest`. In Shower Rear,
+  one `holding_chest` declaration covers both hands of the male role.
+  [Shower Handjob](../packs/hzoi/scenes/15_shower_handjob.json) and
+  [Shower Fellatio](../packs/hzoi/scenes/16_shower_fellatio.json) leave the
+  hands as animated and omit hold actions.
 
 ## Offer an optional animation library
 

@@ -235,7 +235,8 @@ for _,size in ipairs({'single','queen'})do
 end
 assert(not Catalog.get('scenezoi.standing_idle').attachments['hzoi.region_attachment.male'],
  'A no-roster preview must not claim to know an actual participant life stage')
-for _,id in ipairs({'scenezoi.standing_idle','hzoi.standing_idle','hzoi.standing_hand_job','scenezoi.sofa_idle','hzoi.sofa_idle','hzoi.sofa_handjob','hzoi.sofa_fellatio','hzoi.sofa_rear'})do
+for _,id in ipairs({'scenezoi.standing_idle','hzoi.standing_idle','hzoi.standing_hand_job','scenezoi.sofa_idle','hzoi.sofa_idle','hzoi.sofa_handjob','hzoi.sofa_fellatio','hzoi.sofa_rear',
+ 'scenezoi.shower_idle','hzoi.shower_idle','hzoi.shower_handjob','hzoi.shower_fellatio','hzoi.shower_rear'})do
  local attached=resolved_node(id).attachments
  local spec=assert(attached['hzoi.region_attachment.male'])
  assert(spec.participant=='male' and spec.body_profile=='scenezoi.male_crotch' and spec.material_profile=='hzoi.skin_hair')
@@ -244,6 +245,42 @@ for _,id in ipairs({'scenezoi.standing_idle','hzoi.standing_idle','hzoi.standing
  assert(V.equal(spec.retained_tracks,rule.node_animations))
  assert(not attached['hzoi.region_attachment.female'])
  assert(not catalog.nodes[id].attachments,'Resolving coverage must leave the catalog unchanged')
+end
+do
+ local nodes=graph.nodes
+ local core,idle=nodes['scenezoi.shower_idle'],nodes['hzoi.shower_idle']
+ assert(core.starting_hub and core.hub=='shower.booth' and not idle.starting_hub)
+ assert(#core.navigation==1 and core.navigation[1].target==idle.id)
+ assert(#idle.navigation==4 and idle.navigation[1].target==core.id)
+ for _,field in ipairs({'actions','gaze','outfits','tracks','duration','participant_tags'})do
+  assert(V.equal(core[field],idle[field]),'Both shower idles should share '..field)
+ end
+ assert(rule.node_animations[core.id]==rule.node_animations[idle.id])
+ local counterparts={'standing_hand_job','male_standing_female_kneeling_fellatio','standing_rear'}
+ for i,key in ipairs({'handjob','fellatio','rear'})do
+  local activity=nodes['hzoi.shower_'..key]
+  assert(idle.navigation[i+1].target==activity.id)
+  assert(#activity.navigation==1 and activity.navigation[1].target==idle.id)
+  assert(V.equal(activity.furniture,core.furniture) and V.equal(activity.participants,core.participants))
+  -- Gameplay can enter any shower activity directly, skipping both idles.
+  assert(V.equal(activity.outfits,core.outfits),activity.id..' must apply the shower outfits on direct entry')
+  local original=nodes['hzoi.'..counterparts[i]]
+  for _,field in ipairs({'fps','duration','voices','sfx','expressions','tasks','task_completion_sounds','task_completion_voices','movement_timing','completion_responses'})do
+   assert(V.equal(activity[field],original[field]),activity.id..' differs in '..field)
+  end
+  if i==1 then
+   for _,role in ipairs({'male','female'})do
+    assert(V.equal(activity.gaze[role],{participant='male',component='body',bones={'pelvis'}}))
+   end
+  else assert(V.equal(activity.gaze,original.gaze))end
+ end
+ for _,key in ipairs({'idle','handjob','fellatio','rear'})do
+  local item=nodes['hzoi.shower_'..key]
+  local stem='HZoi_shower_'..(key=='rear' and 'rear_sex_grabbing_breasts' or key)..'_'
+  local function track(suffix)return '/HZoi_660649D8/Animations/'..stem..suffix..'.'..stem..suffix end
+  assert(rule.node_animations[item.id]==track('MA'))
+  if key~='idle' then assert(item.tracks.male==track('M') and item.tracks.female==track('F'))end
+ end
 end
 local node=resolved_node('scenezoi.standing_idle')
 local group=V.copy(node);group.participants={first={body='male'},second={body='male'},third={body='female'}};group.attachments=nil;group.id='test.mmf'

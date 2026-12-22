@@ -42,7 +42,7 @@ a separate replacement framework, another game or an animation library.
 - **Sofa body idles:** the new female and male sofa idle motion is granted
   under GPL-3.0-only, including the identical HZoi copies. Those two entries
   are also listed in `excluded_animations`.
-- **Framework bed body idles:** SceneZOI's female and male neutral bed tracks
+- **Framework body idles:** SceneZOI's neutral bed and shower body tracks
   keep their existing GPL permissions. HZoi references them from the
   installed framework. The separate [GPL text](../GPL-3.0-only.txt) applies to
   the GPL-licensed motion.

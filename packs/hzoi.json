@@ -29,6 +29,11 @@
       "hub": "scenezoi.sofa_idle",
       "id": "hzoi.enter_sofa",
       "target": "hzoi.sofa_idle"
+    },
+    {
+      "hub": "scenezoi.shower_idle",
+      "id": "hzoi.enter_shower",
+      "target": "hzoi.shower_idle"
     }
   ],
   "sound_sets": {

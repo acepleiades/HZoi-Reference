@@ -2,13 +2,13 @@
 
 **Looking for the mod?** [Download the free HZoi player ZIP](https://www.patreon.com/skyrimaceanimations/posts/hzoi-public-174452155). [Get SceneZOI](https://acepleiades.github.io/SceneZOI/).
 
-**HZoi Reference** is the authoring edition of **HZoi 1.8.0**. Use
-[SceneZOI 1.14.0 or newer](https://github.com/acepleiades/SceneZOI/releases/tag/v1.14.0)
+**HZoi Reference** is the authoring edition of **HZoi 1.9.0**. Use
+[SceneZOI 1.15.0 or newer](https://github.com/acepleiades/SceneZOI/releases/tag/v1.15.0)
 to build and validate the examples. The [Hand Placement guide](docs/animations.md#hand-placement)
 shows how to declare holds for different body shapes and outfits.
 
-Explore all 51 scene definitions across the standing, solo, single-bed,
-queen-bed and sofa branches. The repository supplies 73 rest-pose
+Explore all 55 scene definitions across the standing, solo, single-bed,
+queen-bed, sofa and shower booth branches. The repository supplies 83 rest-pose
 AnimSequences, 9 supporting ModKit assets and silent replacements
 for all 702 audio sources.
 
@@ -22,7 +22,7 @@ For authoring help and collaboration, join the
   explains why each feature is used and what to test in your own pack.
 - Open the [pack manifest](packs/hzoi.json) and [scene files](packs/hzoi/scenes/).
   Each scene has its own file. The manifest adds paths from SceneZOI’s
-  standing, female solo, single-bed, queen-bed and sofa hubs.
+  standing, female solo, single-bed, queen-bed, sofa and shower booth hubs.
 - Compare [participant and navigation rules](docs/authoring-walkthrough.md#match-the-furniture-and-the-roster)
   to see why a General idle can open even when some destinations are unavailable.
 - Follow the [female solo hub](packs/hzoi/scenes/solo/solo_standing_idle.json)
@@ -39,6 +39,8 @@ For authoring help and collaboration, join the
   [sofa activity](packs/hzoi/scenes/13_sofa_rear.json) for a 44 cm authored
   support plane, role-specific gaze, hands resting on the same Zoi and
   one hand resting on a partner's hand.
+- See how the [shower scenes](docs/authoring-walkthrough.md#support-direct-entry-into-a-shower-scene)
+  keep swimwear and accessories when a gameplay mod starts an activity directly.
 - For more detail, see [voices](docs/voices.md), [expressions](docs/expressions.md),
   [shared scene tasks and definition precedence](docs/scene-tasks.md), and the
   [animation inventory](docs/animations.md).
